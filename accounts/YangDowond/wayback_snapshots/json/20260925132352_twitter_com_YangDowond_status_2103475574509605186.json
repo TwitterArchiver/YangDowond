@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2103468266241098115",
+    "created_at": "2026-09-25T13:23:52.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T14:23:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103475574509605186"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2103475574509605186",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103468266241098115",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在这里我也是绝对不推荐大家尝试阿片类的，具体细节你看这部剧其实就明白了\n对于实在想要尝试劝不住的孩子们，请记住一点：药物是调剂生活的，不要让药物操纵了你的人生"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2103468256157945856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTEFO_ya0AAkxyH.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1030,
+        "media_key": "3_2103468256153747457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTEFO_xawAEDTcl.jpg",
+        "width": 1902
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2103468266241098115",
+        "created_at": "2026-09-25T13:23:52.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T14:23:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103475574509605186"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2103475574509605186",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103468266241098115",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在这里我也是绝对不推荐大家尝试阿片类的，具体细节你看这部剧其实就明白了\n对于实在想要尝试劝不住的孩子们，请记住一点：药物是调剂生活的，不要让药物操纵了你的人生"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103468256157945856",
+            "3_2103468256153747457"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2103468266241098115",
+        "created_at": "2026-09-25T12:54:49.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T13:54:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103468266241098115"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1468741975436263425",
+              "start": 34,
+              "username": "DowondY"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WZbrmzZjtu",
+              "end": 172,
+              "expanded_url": "https://x.com/YangDowond/status/2103468266241098115/photo/1",
+              "media_key": "3_2103468256157945856",
+              "start": 149,
+              "url": "https://t.co/WZbrmzZjtu"
+            },
+            {
+              "display_url": "pic.x.com/WZbrmzZjtu",
+              "end": 172,
+              "expanded_url": "https://x.com/YangDowond/status/2103468266241098115/photo/1",
+              "media_key": "3_2103468256153747457",
+              "start": 149,
+              "url": "https://t.co/WZbrmzZjtu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103468266241098115",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103468256157945856"
+          },
+          {
+            "media_key": "3_2103468256153747457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 96,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "各位中秋快乐呀，今天过节放松一下，40mg1161肌注\n然后我的小号@DowondY ，如果这个号被封了大家可以关注一下这个小号，算是这个号的避难所了（）\n一边用阿片一边看《成瘾剂量》真是舒服啊，强烈推荐大家看这部剧，挺好看的，关于oxycotin的一切，看完之后大家肯定会对这个药物感兴趣的（） https://t.co/WZbrmzZjtu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2103475574509605186",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 321,
+          "like_count": 505,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 786
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

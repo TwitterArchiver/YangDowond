@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106403992213585921"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2106404001738793178",
+    "created_at": "2026-10-03T15:20:23.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T16:20:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106404001738793178"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fQKCh5tbV0",
+          "end": 86,
+          "expanded_url": "https://x.com/YangDowond/status/2106404001738793178/photo/1",
+          "media_key": "3_2106403992213585921",
+          "start": 63,
+          "url": "https://t.co/fQKCh5tbV0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106404001738793178",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106403992213585921"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "似乎陷入了一个阿片和普瑞的循环中…\n每次用完pr+巴氯芬药效退去之后我就得来点阿片，然后戒断两个星期，然后戒断失败再接着用…\n啊，不管了，不想再去思考人生啊，未来啊，成长啊，意义啊一类的话题了，好希望就永远溺于这药效之中啊，既然一些化学分子就可以做到的事情，那赌上一辈子去冒这个风险也就没什么必要了吧…\n不说了，给大家看看我们这里今天的彩虹！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "似乎陷入了一个阿片和普瑞的循环中…\n每次用完pr+巴氯芬药效退去之后我就得来点阿片，然后戒断两个星期，然后戒断失败再接着用… https://t.co/fQKCh5tbV0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2106403992213585921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtzRU1bAAEoA4x.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106403992213585921"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2106404001738793178",
+        "created_at": "2026-10-03T15:20:23.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T16:20:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106404001738793178"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fQKCh5tbV0",
+              "end": 86,
+              "expanded_url": "https://x.com/YangDowond/status/2106404001738793178/photo/1",
+              "media_key": "3_2106403992213585921",
+              "start": 63,
+              "url": "https://t.co/fQKCh5tbV0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106404001738793178",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106403992213585921"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "似乎陷入了一个阿片和普瑞的循环中…\n每次用完pr+巴氯芬药效退去之后我就得来点阿片，然后戒断两个星期，然后戒断失败再接着用…\n啊，不管了，不想再去思考人生啊，未来啊，成长啊，意义啊一类的话题了，好希望就永远溺于这药效之中啊，既然一些化学分子就可以做到的事情，那赌上一辈子去冒这个风险也就没什么必要了吧…\n不说了，给大家看看我们这里今天的彩虹！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "似乎陷入了一个阿片和普瑞的循环中…\n每次用完pr+巴氯芬药效退去之后我就得来点阿片，然后戒断两个星期，然后戒断失败再接着用… https://t.co/fQKCh5tbV0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106404001738793178",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 358,
+          "following_count": 333,
+          "like_count": 530,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 868
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106359863937036288"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2106358969732411422",
+    "created_at": "2026-10-03T12:25:02.000Z",
+    "display_text_range": [
+      7,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T13:25:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106359870836666640"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1476198137589268480",
+          "start": 0,
+          "username": "N3kuv"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uNskYFuyI2",
+          "end": 140,
+          "expanded_url": "https://x.com/YangDowond/status/2106359870836666640/photo/1",
+          "media_key": "3_2106359863937036288",
+          "start": 117,
+          "url": "https://t.co/uNskYFuyI2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106359870836666640",
+    "in_reply_to_user_id": "1476198137589268480",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106359863937036288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106358969732411422",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@N3kuv 恰好踩了两个坑，我普瑞戒断和1161戒断完全撞在一起了（还有曲马多，我肌注40mg口服40mg1161之后一般还要口服200mg速释曲马多）…\n我把自己封在房间里呆了三天然后在公园逛了四天，到现在才熬过这种痛苦感觉（） https://t.co/uNskYFuyI2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1168,
+        "media_key": "3_2106359863937036288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtLIuMbcAALdlM.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106359863937036288"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2106358969732411422",
+        "created_at": "2026-10-03T12:25:02.000Z",
+        "display_text_range": [
+          7,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T13:25:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106359870836666640"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1476198137589268480",
+              "start": 0,
+              "username": "N3kuv"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uNskYFuyI2",
+              "end": 140,
+              "expanded_url": "https://x.com/YangDowond/status/2106359870836666640/photo/1",
+              "media_key": "3_2106359863937036288",
+              "start": 117,
+              "url": "https://t.co/uNskYFuyI2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106359870836666640",
+        "in_reply_to_user_id": "1476198137589268480",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106359863937036288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106358969732411422",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@N3kuv 恰好踩了两个坑，我普瑞戒断和1161戒断完全撞在一起了（还有曲马多，我肌注40mg口服40mg1161之后一般还要口服200mg速释曲马多）…\n我把自己封在房间里呆了三天然后在公园逛了四天，到现在才熬过这种痛苦感觉（） https://t.co/uNskYFuyI2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476198137589268480",
+        "conversation_id": "2106358969732411422",
+        "created_at": "2026-10-03T12:21:27.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T13:21:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106358969732411422"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106358969732411422",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "⚠️⚠️⚠️警惕肌注1161，这种用法药效来的快成瘾也快。如果你连普瑞戒断都熬不过去，那就别肌注1161，而且阿片成瘾是生理和心理的双重折磨……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106359870836666640",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 353,
+          "following_count": 330,
+          "like_count": 529,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 861
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-29T14:29:24.000Z",
+        "description": "20 ⬇️ / 冲动自杀心理疏导 • 药物咨询 请看我tg/不是药商，不贩卖列管药，不滥用任何物质/我没有任何药物渠道",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+xJGsITQkFGMxN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+xJGsITQkFGMxNTM0",
+                "start": 0,
+                "url": "https://t.co/jM2uM0tOuC"
+              }
+            ]
+          }
+        },
+        "id": "1476198137589268480",
+        "is_identity_verified": false,
+        "location": "https://t.me/nekocaline",
+        "most_recent_tweet_id": "2106359543244759243",
+        "name": "ThePeaceOfMyMind",
+        "pinned_tweet_id": "2103393801754812563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476198137589268480/1790228628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100747986183815168/1nRI_rj4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 661,
+          "following_count": 738,
+          "like_count": 7004,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 1020
+        },
+        "url": "https://t.co/jM2uM0tOuC",
+        "username": "N3kuv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

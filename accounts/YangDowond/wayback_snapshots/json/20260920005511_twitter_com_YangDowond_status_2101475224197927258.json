@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2101472678381043737",
+    "created_at": "2026-09-20T00:55:11.000Z",
+    "display_text_range": [
+      16,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T01:55:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101475224197927258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2097186732127248384",
+          "start": 0,
+          "username": "Yuki114514_DXM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101475224197927258",
+    "in_reply_to_user_id": "2097186732127248384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101472678381043737",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki114514_DXM 回归了它们本来的用途（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2101472678381043737",
+        "created_at": "2026-09-20T00:55:11.000Z",
+        "display_text_range": [
+          16,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T01:55:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101475224197927258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2097186732127248384",
+              "start": 0,
+              "username": "Yuki114514_DXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101475224197927258",
+        "in_reply_to_user_id": "2097186732127248384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101472678381043737",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki114514_DXM 回归了它们本来的用途（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2097186732127248384",
+        "conversation_id": "2101472678381043737",
+        "created_at": "2026-09-20T00:45:04.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T01:45:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101472678381043737"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2101472678381043737",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨晚白兔加dxm止咳效果是真的猛，长期肺部感觉有堵塞，今早上起来的时候深呼吸啥感觉都没有，也不堵了也不咳，很舒服"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2101475224197927258",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291,
+          "following_count": 308,
+          "like_count": 491,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 736
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T04:54:49.000Z",
+        "description": "8.0 /此号静默中\n示我以真\n@Cecey33与@Yuki1161_IC26 @Yuki3Mepcpy的附庸",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 16,
+                "username": "Cecey33"
+              },
+              {
+                "end": 39,
+                "start": 25,
+                "username": "Yuki1161_IC26"
+              },
+              {
+                "end": 52,
+                "start": 40,
+                "username": "Yuki3Mepcpy"
+              }
+            ]
+          }
+        },
+        "id": "2097186732127248384",
+        "is_identity_verified": false,
+        "location": "杉之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2101473503715217670",
+        "name": "岐",
+        "pinned_tweet_id": "2100150644942250469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097186732127248384/1789393810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100137736669675520/W1v-9w9A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 66,
+          "like_count": 118,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 199
+        },
+        "url": "",
+        "username": "Yuki114514_DXM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

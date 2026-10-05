@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2106417033764274343",
+    "created_at": "2026-10-03T18:05:22.000Z",
+    "display_text_range": [
+      17,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T19:05:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106445519652618531"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2103402426812489728",
+          "start": 0,
+          "username": "MutsumiDisappea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106445519652618531",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106445131419422751",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MutsumiDisappea 目前激动Sigma-1受体日常能见到的，效力最高的物质其实是-氟伏沙明（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2106417033764274343",
+        "created_at": "2026-10-03T18:05:22.000Z",
+        "display_text_range": [
+          17,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T19:05:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106445519652618531"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2103402426812489728",
+              "start": 0,
+              "username": "MutsumiDisappea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106445519652618531",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106445131419422751",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MutsumiDisappea 目前激动Sigma-1受体日常能见到的，效力最高的物质其实是-氟伏沙明（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2106417033764274343",
+        "created_at": "2026-10-03T18:03:49.000Z",
+        "display_text_range": [
+          17,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T19:03:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106445131419422751"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2103402426812489728",
+              "start": 0,
+              "username": "MutsumiDisappea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106445131419422751",
+        "in_reply_to_user_id": "2103402426812489728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我原来也经常这么玩，这就是Sigma-1受体的作用了！这个受体本来是在细胞内的内质网上帮助修正折叠错误的蛋白质和控制细胞内的钙离子浓度，然后如果被DXM原药强效激动这个受体会漂移到细胞膜并去与各种受体结合修改它们的底层逻辑上，它因为负责调节细胞内的钙离子储备而DXM的强效激动，会导致它强效激活，导致运动控制中枢（尤其是小脑的浦肯野细胞）内部的钙离子信号发生严重的相位错乱，并导致精神上的各种错乱（）\n但是这受体被强效激活还会导致脑源性神经营养因子强效释放，修复损伤的和枯萎的神经，这也是Auvelity抗抑郁的原理\n疫情的时候还发现这个受体被激活可以直接在内质网层面阻断炎症信号的传递，有效防止致死性的细胞因子风暴，超级神奇的！\n这些东西都是超级前沿的神经科学研究成果呀！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106442870194585634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MutsumiDisappea 我原来也经常这么玩，这就是Sigma-1受体的作用了！这个受体本来是在细胞内的内质网上帮助修正折叠错误的蛋白质和控制细胞内的钙离子浓度，然后如果被DXM原药强效激动这个受体会漂移到细胞膜并去与各种受体结合修改它们的底层逻辑上，它因为负责调节细胞内的钙离子储备而DXM的强效激动，会导致它强效激"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106445519652618531",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 363,
+          "following_count": 337,
+          "like_count": 531,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T08:52:34.000Z",
+        "description": "小睦的5代目转生号~\n好久不见呀，米娜桑 ヾ(^▽^*)))\n这次又会活多久呢？以及我这个人还会活多久呢？？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "http://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/fpos7uKWBl"
+              }
+            ]
+          }
+        },
+        "id": "2103402426812489728",
+        "is_identity_verified": false,
+        "location": "Mercy所在之处",
+        "most_recent_tweet_id": "2106442870194585634",
+        "name": "MutsumiDisappeared",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103402426812489728/1790326892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103408078993707008/2T3ZbJBq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 92,
+          "like_count": 262,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 113
+        },
+        "url": "https://t.co/fpos7uKWBl",
+        "username": "MutsumiDisappea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

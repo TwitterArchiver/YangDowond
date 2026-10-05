@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2106019762723786808",
+    "created_at": "2026-10-02T14:05:38.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T15:05:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106022802096795714"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2106022802096795714",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106019762723786808",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还得是公园里有活人感，阿片戒断感觉自己要死了，跑到公园去买杯咖啡听那里的人们野外ktv还挺有趣的，我身上那股死人味一下就消退了不少（"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106019738879168513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToVy1nakAE-E7O.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2106019738879193088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToVy1na8AAZ4CB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2106019762723786808",
+        "created_at": "2026-10-02T14:05:38.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T15:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106022802096795714"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106022802096795714",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106019762723786808",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还得是公园里有活人感，阿片戒断感觉自己要死了，跑到公园去买杯咖啡听那里的人们野外ktv还挺有趣的，我身上那股死人味一下就消退了不少（"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106019738879168513",
+            "3_2106019738879193088"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2106019762723786808",
+        "created_at": "2026-10-02T13:53:34.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:53:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106019762723786808"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Plj90VwgA",
+              "end": 91,
+              "expanded_url": "https://x.com/YangDowond/status/2106019762723786808/photo/1",
+              "media_key": "3_2106019738879168513",
+              "start": 68,
+              "url": "https://t.co/9Plj90VwgA"
+            },
+            {
+              "display_url": "pic.x.com/9Plj90VwgA",
+              "end": 91,
+              "expanded_url": "https://x.com/YangDowond/status/2106019762723786808/photo/1",
+              "media_key": "3_2106019738879193088",
+              "start": 68,
+              "url": "https://t.co/9Plj90VwgA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106019762723786808",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106019738879168513"
+          },
+          {
+            "media_key": "3_2106019738879193088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一杯瑞幸半杯冰，这太夸张了，以及几包无意义的联名纸（）\n用咖啡因来对冲阿片戒断效果还不错，我倒是觉得我阿片戒断还能开车倒是挺神奇的（） https://t.co/9Plj90VwgA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106022802096795714",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 325,
+          "like_count": 520,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 834
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

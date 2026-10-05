@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104559161141006336",
+        "3_2104559161132580865"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2104559178249605206",
+    "created_at": "2026-09-28T13:09:43.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T14:09:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104559178249605206"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/izLLwHfGKH",
+          "end": 116,
+          "expanded_url": "https://x.com/YangDowond/status/2104559178249605206/photo/1",
+          "media_key": "3_2104559161141006336",
+          "start": 93,
+          "url": "https://t.co/izLLwHfGKH"
+        },
+        {
+          "display_url": "pic.x.com/izLLwHfGKH",
+          "end": 116,
+          "expanded_url": "https://x.com/YangDowond/status/2104559178249605206/photo/1",
+          "media_key": "3_2104559161132580865",
+          "start": 93,
+          "url": "https://t.co/izLLwHfGKH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104559178249605206",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2104559161141006336"
+      },
+      {
+        "media_key": "3_2104559161132580865"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "GABA结构衍生药物第三弹来了呦\n上一弹我们聊到了，既然GABA系统有不可逆酶抑制剂，那有没有选择性再摄取抑制剂呢？有的朋友，有的\n噻加宾（Tiagabine)，商品名Gabitril\n这个药物的结构是把GABA的骨架强行扭成了一个叫作哌啶羧酸的环状结构，并挂上了两个巨大的噻吩环，它不碰降解GABA的酶，而是堵住了神经突触上的GABA转运蛋白（GAT-1），让释放出来的GABA无法被回收，只能在突触间隙里持续发挥抑制作用，其中GAT-1是大脑中的GABA转运蛋白的主要亚型，占比大约85%\n它的适应症是癫痫的辅助治疗和惊厥的辅助治疗，但也可以超说明书用药用于改善睡眠和抗焦虑，在改善睡眠的使用上它的效果接近另一种很神奇的药物-加波沙朵，然后呢美国睡眠医学会2017年临床实践指南建议不要使用这个物质来治疗失眠，因为“宣称疗效有限”\n有一些证据显示这个物质，完全没有癫痫发作史的服用之后药物代谢出去可能会增加癫痫的风险，因此请各位谨慎评估，如想尝试务必小心\n然后国内没有批这个药，但不要紧，CAS号在这里：115103-54-3（）\n图1，该物质的键线式\n图2，市售的该药物，由梯瓦制药生产（那么为什么会是梯瓦这个仿制药大厂生产的呢，原研在哪里呢？答案是原研该药物的公司叫Cephalon，这公司其他的有名产品还有莫达非尼这种神奇物质，但它早就被梯瓦收购啦！梯瓦如今就是原研，怎么样，仿制药大厂的原研，感觉很神奇吧）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "GABA结构衍生药物第三弹来了呦\n上一弹我们聊到了，既然GABA系统有不可逆酶抑制剂，那有没有选择性再摄取抑制剂呢？有的朋友，有的\n噻加宾（Tiagabine)，商品名Gabitril https://t.co/izLLwHfGKH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 514,
+        "media_key": "3_2104559161141006336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTTlaBiakAAHCxC.jpg",
+        "width": 1024
+      },
+      {
+        "height": 447,
+        "media_key": "3_2104559161132580865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTTlaBgaAAEVb8X.jpg",
+        "width": 447
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104559161141006336",
+            "3_2104559161132580865"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2104559178249605206",
+        "created_at": "2026-09-28T13:09:43.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T14:09:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104559178249605206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/izLLwHfGKH",
+              "end": 116,
+              "expanded_url": "https://x.com/YangDowond/status/2104559178249605206/photo/1",
+              "media_key": "3_2104559161141006336",
+              "start": 93,
+              "url": "https://t.co/izLLwHfGKH"
+            },
+            {
+              "display_url": "pic.x.com/izLLwHfGKH",
+              "end": 116,
+              "expanded_url": "https://x.com/YangDowond/status/2104559178249605206/photo/1",
+              "media_key": "3_2104559161132580865",
+              "start": 93,
+              "url": "https://t.co/izLLwHfGKH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104559178249605206",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104559161141006336"
+          },
+          {
+            "media_key": "3_2104559161132580865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "GABA结构衍生药物第三弹来了呦\n上一弹我们聊到了，既然GABA系统有不可逆酶抑制剂，那有没有选择性再摄取抑制剂呢？有的朋友，有的\n噻加宾（Tiagabine)，商品名Gabitril\n这个药物的结构是把GABA的骨架强行扭成了一个叫作哌啶羧酸的环状结构，并挂上了两个巨大的噻吩环，它不碰降解GABA的酶，而是堵住了神经突触上的GABA转运蛋白（GAT-1），让释放出来的GABA无法被回收，只能在突触间隙里持续发挥抑制作用，其中GAT-1是大脑中的GABA转运蛋白的主要亚型，占比大约85%\n它的适应症是癫痫的辅助治疗和惊厥的辅助治疗，但也可以超说明书用药用于改善睡眠和抗焦虑，在改善睡眠的使用上它的效果接近另一种很神奇的药物-加波沙朵，然后呢美国睡眠医学会2017年临床实践指南建议不要使用这个物质来治疗失眠，因为“宣称疗效有限”\n有一些证据显示这个物质，完全没有癫痫发作史的服用之后药物代谢出去可能会增加癫痫的风险，因此请各位谨慎评估，如想尝试务必小心\n然后国内没有批这个药，但不要紧，CAS号在这里：115103-54-3（）\n图1，该物质的键线式\n图2，市售的该药物，由梯瓦制药生产（那么为什么会是梯瓦这个仿制药大厂生产的呢，原研在哪里呢？答案是原研该药物的公司叫Cephalon，这公司其他的有名产品还有莫达非尼这种神奇物质，但它早就被梯瓦收购啦！梯瓦如今就是原研，怎么样，仿制药大厂的原研，感觉很神奇吧）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "GABA结构衍生药物第三弹来了呦\n上一弹我们聊到了，既然GABA系统有不可逆酶抑制剂，那有没有选择性再摄取抑制剂呢？有的朋友，有的\n噻加宾（Tiagabine)，商品名Gabitril https://t.co/izLLwHfGKH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2104559178249605206",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 325,
+          "like_count": 519,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 816
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

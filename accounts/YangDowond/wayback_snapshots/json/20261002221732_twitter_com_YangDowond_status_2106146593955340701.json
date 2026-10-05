@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2106021221641101352",
+    "created_at": "2026-10-02T22:17:32.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T23:17:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106146593955340701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2064236987213905920",
+          "start": 0,
+          "username": "YuukiReina2023"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106146593955340701",
+    "in_reply_to_user_id": "2064236987213905920",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106047812408623211",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuukiReina2023 抱抱🥰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2106021221641101352",
+        "created_at": "2026-10-02T22:17:32.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T23:17:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106146593955340701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2064236987213905920",
+              "start": 0,
+              "username": "YuukiReina2023"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106146593955340701",
+        "in_reply_to_user_id": "2064236987213905920",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106047812408623211",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuukiReina2023 抱抱🥰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064236987213905920",
+        "conversation_id": "2106021221641101352",
+        "created_at": "2026-10-02T15:45:01.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T16:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106047812408623211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106047812408623211",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106021221641101352",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 草，抱抱哥哥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106146593955340701",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 326,
+          "like_count": 527,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 846
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T06:44:46.000Z",
+        "description": "A cute autistic kiddo and her gadgets: Dreams of becoming a fox-girl engineer, dabbles in electronics & coding😊\n\n哥@YangDowond 老婆@LolingVerse 姐姐@smiroyama",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 114,
+                "username": "YangDowond"
+              },
+              {
+                "end": 140,
+                "start": 128,
+                "username": "LolingVerse"
+              },
+              {
+                "end": 153,
+                "start": 143,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/YuukiReina2023",
+                "end": 23,
+                "expanded_url": "https://github.com/YuukiReina2023",
+                "start": 0,
+                "url": "https://t.co/2dFOiyRx87"
+              }
+            ]
+          }
+        },
+        "id": "2064236987213905920",
+        "is_identity_verified": false,
+        "location": "京都第二赤十字病院",
+        "most_recent_tweet_id": "2106047918310650257",
+        "name": "𝒴𝓊𝓊𝓀𝒾ℛℯ𝒾𝓃𝒶×𝒟𝒾𝓈ℴ𝓇𝒹ℯ𝓇",
+        "pinned_tweet_id": "2105259283688620420",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064236987213905920/1787368592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086683250437537792/gnAY6x_z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 252,
+          "like_count": 2224,
+          "listed_count": 0,
+          "media_count": 102,
+          "tweet_count": 579
+        },
+        "url": "https://t.co/2dFOiyRx87",
+        "username": "YuukiReina2023",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

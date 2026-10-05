@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2104398621336912177",
+    "created_at": "2026-09-28T03:58:38.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T04:58:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104420495303352424"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2104420495303352424",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104398621336912177",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "FreeODwiki也有这个药物的更详细的介绍，更广泛的翻译的名字是匹卡米林，感兴趣的同学可以买一些尝试一下（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 505,
+        "media_key": "3_2104398604328947712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTRTYYza0AAlOTl.jpg",
+        "width": 1280
+      },
+      {
+        "height": 692,
+        "media_key": "3_2104398604328935424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTRTYYzaoAAB858.jpg",
+        "width": 700
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2104398621336912177",
+        "created_at": "2026-09-28T03:58:38.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T04:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104420495303352424"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104420495303352424",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104398621336912177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "FreeODwiki也有这个药物的更详细的介绍，更广泛的翻译的名字是匹卡米林，感兴趣的同学可以买一些尝试一下（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104398604328947712",
+            "3_2104398604328935424"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2104398621336912177",
+        "created_at": "2026-09-28T02:31:43.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T03:31:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104398621336912177"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mOyJPG435m",
+              "end": 179,
+              "expanded_url": "https://x.com/YangDowond/status/2104398621336912177/photo/1",
+              "media_key": "3_2104398604328947712",
+              "start": 156,
+              "url": "https://t.co/mOyJPG435m"
+            },
+            {
+              "display_url": "pic.x.com/mOyJPG435m",
+              "end": 179,
+              "expanded_url": "https://x.com/YangDowond/status/2104398621336912177/photo/1",
+              "media_key": "3_2104398604328935424",
+              "start": 156,
+              "url": "https://t.co/mOyJPG435m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104398621336912177",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104398604328947712"
+          },
+          {
+            "media_key": "3_2104398604328935424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "给各位介绍一个社会主义制药产业的独特GABA结构产物-皮卡米隆 (Picamilon)，苏联制药产业的杰作，把烟酸（维生素 B3，强效血管扩张剂）和GABA缝合在一起，利用烟酸强大的血脑屏障穿透力，把GABA挤进大脑，它进入体内会完全水解为GABA和烟酸，它奇迹地融合了血管扩张的清醒感和GABA的轻度抗焦虑感\n图1是它的健线式，图2是在俄罗斯销售的皮卡米隆，剂量为20mg\n在其他的国家一般是以食品补剂销售，FDA和大部分国家没有批准它（）\n它的CAS号是34562-97-5（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 126,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "给各位介绍一个社会主义制药产业的独特GABA结构产物-皮卡米隆 (Picamilon)，苏联制药产业的杰作，把烟酸（维生素 B3，强效血管扩张剂）和GABA缝合在一起，利用烟酸强大的血脑屏障穿透力，把GABA挤进大脑，它进入体内会完全水解为GABA和烟酸，它奇迹地融合了血管扩张的清醒感和GABA的轻度抗焦虑感 https://t.co/mOyJPG435m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2104420495303352424",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 312,
+          "following_count": 323,
+          "like_count": 512,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 807
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

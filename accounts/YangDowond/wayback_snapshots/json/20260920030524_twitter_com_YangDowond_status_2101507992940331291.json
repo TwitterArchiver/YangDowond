@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2101488178159042560"
+      ],
+      "media_source_tweet_id": [
+        "2101488188472848565"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2101507992940331291",
+    "created_at": "2026-09-20T03:05:24.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T04:05:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101507992940331291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2101482454079168513",
+          "start": 3,
+          "username": "HyperInutile"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QEakhUmJ0P",
+          "end": 82,
+          "expanded_url": "https://x.com/HyperInutile/status/2101488188472848565/photo/1",
+          "media_key": "3_2101488178159042560",
+          "start": 59,
+          "url": "https://t.co/QEakhUmJ0P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101507992940331291",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2101488178159042560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101488188472848565",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HyperInutile: 大号因雪兔惨遭限制，禁言过程中Nui将以此备用号继续与各位互动┌(┌´ཀ`)┐！ https://t.co/QEakhUmJ0P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2030,
+        "media_key": "3_2101488178159042560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSn8XSbaQAAIFjm.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101488178159042560"
+          ],
+          "media_source_tweet_id": [
+            "2101488188472848565"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2101507992940331291",
+        "created_at": "2026-09-20T03:05:24.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T04:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101507992940331291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2101482454079168513",
+              "start": 3,
+              "username": "HyperInutile"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QEakhUmJ0P",
+              "end": 82,
+              "expanded_url": "https://x.com/HyperInutile/status/2101488188472848565/photo/1",
+              "media_key": "3_2101488178159042560",
+              "start": 59,
+              "url": "https://t.co/QEakhUmJ0P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101507992940331291",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2101488178159042560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101488188472848565",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HyperInutile: 大号因雪兔惨遭限制，禁言过程中Nui将以此备用号继续与各位互动┌(┌´ཀ`)┐！ https://t.co/QEakhUmJ0P"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101488178159042560"
+          ]
+        },
+        "author_id": "2101482454079168513",
+        "conversation_id": "2101488188472848565",
+        "created_at": "2026-09-20T01:46:42.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T02:46:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101488188472848565"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QEakhUmJ0P",
+              "end": 64,
+              "expanded_url": "https://x.com/HyperInutile/status/2101488188472848565/photo/1",
+              "media_key": "3_2101488178159042560",
+              "start": 41,
+              "url": "https://t.co/QEakhUmJ0P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101488188472848565",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2101488178159042560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "大号因雪兔惨遭限制，禁言过程中Nui将以此备用号继续与各位互动┌(┌´ཀ`)┐！ https://t.co/QEakhUmJ0P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2101507992940331291",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 308,
+          "like_count": 492,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 738
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T01:26:20.000Z",
+        "description": "如今我们只有这一个去处",
+        "id": "2101482454079168513",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101500704074424792",
+        "name": "Nui",
+        "pinned_tweet_id": "2101488188472848565",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101482454079168513/1789869168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101483925386477569/2cIden52_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 32,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "HyperInutile",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

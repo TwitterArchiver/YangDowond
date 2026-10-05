@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2106382567138340864"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2106337042984743392",
+    "created_at": "2026-10-03T13:55:15.000Z",
+    "display_text_range": [
+      27,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T14:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106382575732466019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089362780633931776",
+          "start": 0,
+          "username": "chooselifehnvj"
+        },
+        {
+          "end": 26,
+          "id": "2087636528633982976",
+          "start": 16,
+          "username": "67De_dian"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/b2JAFxlElr",
+          "end": 65,
+          "expanded_url": "https://x.com/YangDowond/status/2106382575732466019/photo/1",
+          "media_key": "16_2106382567138340864",
+          "start": 42,
+          "url": "https://t.co/b2JAFxlElr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106382575732466019",
+    "in_reply_to_user_id": "2089362780633931776",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2106382567138340864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106337042984743392",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chooselifehnvj @67De_dian 是六点的货！六点的pr很正！ https://t.co/b2JAFxlElr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 188,
+        "media_key": "16_2106382567138340864",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HTtfyONbMAAFQ8L.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HTtfyONbMAAFQ8L.mp4"
+          }
+        ],
+        "width": 346
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106337028585783296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs2Xh4bgAAsZBB.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2106337029038735360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTs2XjkbAAAQ0iY.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2106382567138340864"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2106337042984743392",
+        "created_at": "2026-10-03T13:55:15.000Z",
+        "display_text_range": [
+          27,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T14:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106382575732466019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089362780633931776",
+              "start": 0,
+              "username": "chooselifehnvj"
+            },
+            {
+              "end": 26,
+              "id": "2087636528633982976",
+              "start": 16,
+              "username": "67De_dian"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/b2JAFxlElr",
+              "end": 65,
+              "expanded_url": "https://x.com/YangDowond/status/2106382575732466019/photo/1",
+              "media_key": "16_2106382567138340864",
+              "start": 42,
+              "url": "https://t.co/b2JAFxlElr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106382575732466019",
+        "in_reply_to_user_id": "2089362780633931776",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2106382567138340864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106337042984743392",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chooselifehnvj @67De_dian 是六点的货！六点的pr很正！ https://t.co/b2JAFxlElr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106337028585783296",
+            "3_2106337029038735360"
+          ]
+        },
+        "author_id": "2089362780633931776",
+        "conversation_id": "2106337042984743392",
+        "created_at": "2026-10-03T10:54:19.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:54:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106337042984743392"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "2087636528633982976",
+              "start": 11,
+              "username": "67De_dian"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MP2otWvHJK",
+              "end": 67,
+              "expanded_url": "https://x.com/chooselifehnvj/status/2106337042984743392/photo/1",
+              "media_key": "3_2106337028585783296",
+              "start": 44,
+              "url": "https://t.co/MP2otWvHJK"
+            },
+            {
+              "display_url": "pic.x.com/MP2otWvHJK",
+              "end": 67,
+              "expanded_url": "https://x.com/chooselifehnvj/status/2106337042984743392/photo/1",
+              "media_key": "3_2106337029038735360",
+              "start": 44,
+              "url": "https://t.co/MP2otWvHJK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106337042984743392",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106337028585783296"
+          },
+          {
+            "media_key": "3_2106337029038735360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 204,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "240tdxm\n爱来自@67De_dian大家都来找他买dxm呀pr和1161也有售🥰 https://t.co/MP2otWvHJK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106382575732466019",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 355,
+          "following_count": 332,
+          "like_count": 529,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 865
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "想拥有坚硬躯壳",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106378622965813497",
+        "name": "桥克力",
+        "pinned_tweet_id": "2106296676713701622",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 267,
+          "like_count": 160,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 452
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T20:25:09.000Z",
+        "description": "可以叫我6点。700fo前世@6De_dian\n\n让我明天 将一切重新来 该有多好？\n我一定更不负责任的生活 早知道。\n\n永远偏爱：@Korewoizontoyo\n\n｜双相｜ODer｜oc｜同人｜画手｜负能｜\n发什么随心情\n不见证不争议\n查属性回fo\n药理学爱好正在学习中…\n会尽力回答您的问题，可以私信我哦\npr有售",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "6De_dian"
+              },
+              {
+                "end": 81,
+                "start": 66,
+                "username": "Korewoizontoyo"
+              }
+            ]
+          }
+        },
+        "id": "2087636528633982976",
+        "is_identity_verified": false,
+        "location": "逝去",
+        "most_recent_tweet_id": "2106321540770099641",
+        "name": "绝望_6De点",
+        "pinned_tweet_id": "2087667609223524719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087636528633982976/1786566851",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087637037096771584/rJV3QI9C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 840,
+          "following_count": 494,
+          "like_count": 5169,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 1492
+        },
+        "url": "",
+        "username": "67De_dian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

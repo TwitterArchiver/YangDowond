@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2106238373111447977",
+    "created_at": "2026-10-03T18:23:31.000Z",
+    "display_text_range": [
+      9,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T19:23:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106450088214319201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2074646166273462272",
+          "start": 0,
+          "username": "DBULxxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106450088214319201",
+    "in_reply_to_user_id": "2074646166273462272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106424829113258337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DBULxxx 口服就可以，一般是灌胶囊，玩得多的老手和胆大的可以肌注，剂量的话得看你的体重基数，一般是300-400mg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2106238373111447977",
+        "created_at": "2026-10-03T18:23:31.000Z",
+        "display_text_range": [
+          9,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T19:23:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106450088214319201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2074646166273462272",
+              "start": 0,
+              "username": "DBULxxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106450088214319201",
+        "in_reply_to_user_id": "2074646166273462272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106424829113258337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DBULxxx 口服就可以，一般是灌胶囊，玩得多的老手和胆大的可以肌注，剂量的话得看你的体重基数，一般是300-400mg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074646166273462272",
+        "conversation_id": "2106238373111447977",
+        "created_at": "2026-10-03T16:43:09.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T17:43:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106424829113258337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106424829113258337",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106238373111447977",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 这个怎么玩w）好想玩这个"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106450088214319201",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 363,
+          "following_count": 338,
+          "like_count": 531,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 885
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T00:08:17.000Z",
+        "description": "💊什么都干的凑四斋ᜊ•͈⌔•͈ᜊ\n\nShangHai/♑07 /ENTJ /coser /餐券 /od毒蟲w /🖥️ /🎧 /🏸 /🤿 /🎨 /brat /二游 /休学 /成分复杂x（我对什么都感兴趣，欢迎聊天互fo喵",
+        "id": "2074646166273462272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106424829113258337",
+        "name": "凉yy.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074646166273462272/1783469754",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074647975658496001/IV-FWbky_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 69,
+          "like_count": 79,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "DBULxxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

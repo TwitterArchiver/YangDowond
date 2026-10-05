@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2103371323301085381",
+    "created_at": "2026-09-25T08:04:47.000Z",
+    "display_text_range": [
+      7,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T09:04:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103395273318031619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1476198137589268480",
+          "start": 0,
+          "username": "N3kuv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103395273318031619",
+    "in_reply_to_user_id": "1476198137589268480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103371323301085381",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@N3kuv 但是美洛加巴林药效还是很好的，之前带状疱疹真的差点没疼死我，吃点美洛加巴林确实能压住疼痛，但滥用价值真的非常低（）\n至于克里加巴林，那真的是完全没有滥用价值了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 865,
+        "media_key": "3_2103371305466974208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTCtDuUb0AAg_r3.jpg",
+        "width": 1832
+      },
+      {
+        "height": 556,
+        "media_key": "3_2103371311565443072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTCtEFCbEAAi6_4.jpg",
+        "width": 1772
+      },
+      {
+        "height": 607,
+        "media_key": "3_2103371317835886592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTCtEcZacAAo-CU.jpg",
+        "width": 1830
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2103371323301085381",
+        "created_at": "2026-09-25T08:04:47.000Z",
+        "display_text_range": [
+          7,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T09:04:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103395273318031619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1476198137589268480",
+              "start": 0,
+              "username": "N3kuv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103395273318031619",
+        "in_reply_to_user_id": "1476198137589268480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103371323301085381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@N3kuv 但是美洛加巴林药效还是很好的，之前带状疱疹真的差点没疼死我，吃点美洛加巴林确实能压住疼痛，但滥用价值真的非常低（）\n至于克里加巴林，那真的是完全没有滥用价值了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103371305466974208",
+            "3_2103371311565443072",
+            "3_2103371317835886592"
+          ]
+        },
+        "author_id": "1476198137589268480",
+        "conversation_id": "2103371323301085381",
+        "created_at": "2026-09-25T06:29:36.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T07:29:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103371323301085381"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pKMzVls75B",
+              "end": 123,
+              "expanded_url": "https://x.com/N3kuv/status/2103371323301085381/photo/1",
+              "media_key": "3_2103371305466974208",
+              "start": 100,
+              "url": "https://t.co/pKMzVls75B"
+            },
+            {
+              "display_url": "pic.x.com/pKMzVls75B",
+              "end": 123,
+              "expanded_url": "https://x.com/N3kuv/status/2103371323301085381/photo/1",
+              "media_key": "3_2103371311565443072",
+              "start": 100,
+              "url": "https://t.co/pKMzVls75B"
+            },
+            {
+              "display_url": "pic.x.com/pKMzVls75B",
+              "end": 123,
+              "expanded_url": "https://x.com/N3kuv/status/2103371323301085381/photo/1",
+              "media_key": "3_2103371317835886592",
+              "start": 100,
+              "url": "https://t.co/pKMzVls75B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103371323301085381",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103371305466974208"
+          },
+          {
+            "media_key": "3_2103371311565443072"
+          },
+          {
+            "media_key": "3_2103371317835886592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 508,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "今天翻药物说明书，继续跟大家聊聊克利加巴林和米洛巴林这两个药。\n\n其实看一个药有没有滥用价值\n你不止可以从网上搜\n\n也可以看这些药物的说明书。\n\n（图一、普瑞巴林。图二、克利加巴林。图三、美洛巴林） https://t.co/pKMzVls75B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2103395273318031619",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 318,
+          "like_count": 499,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 779
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-29T14:29:24.000Z",
+        "description": "20 ⬇️ / 冲动自杀干预 • 药物咨询 请看我tg/不是药商，不贩卖列管药，不滥用任何物质/我没有任何药物渠道",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+xJGsITQkFGMxN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+xJGsITQkFGMxNTM0",
+                "start": 0,
+                "url": "https://t.co/jM2uM0tOuC"
+              }
+            ]
+          }
+        },
+        "id": "1476198137589268480",
+        "is_identity_verified": false,
+        "location": "https://t.me/nekocaline",
+        "most_recent_tweet_id": "2103394768114098334",
+        "name": "天使尘（见过曲马多本人）",
+        "pinned_tweet_id": "2103393801754812563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476198137589268480/1790228628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100747986183815168/1nRI_rj4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 668,
+          "like_count": 6800,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 919
+        },
+        "url": "https://t.co/jM2uM0tOuC",
+        "username": "N3kuv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

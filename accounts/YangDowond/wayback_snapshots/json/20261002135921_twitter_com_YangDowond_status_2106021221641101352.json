@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106021206474522624",
+        "3_2106021206440939521"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2106021221641101352",
+    "created_at": "2026-10-02T13:59:21.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T14:59:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106021221641101352"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HLOSSXJDt1",
+          "end": 76,
+          "expanded_url": "https://x.com/YangDowond/status/2106021221641101352/photo/1",
+          "media_key": "3_2106021206474522624",
+          "start": 53,
+          "url": "https://t.co/HLOSSXJDt1"
+        },
+        {
+          "display_url": "pic.x.com/HLOSSXJDt1",
+          "end": 76,
+          "expanded_url": "https://x.com/YangDowond/status/2106021221641101352/photo/1",
+          "media_key": "3_2106021206440939521",
+          "start": 53,
+          "url": "https://t.co/HLOSSXJDt1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106021221641101352",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106021206474522624"
+      },
+      {
+        "media_key": "3_2106021206440939521"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "阿片戒断可乐定就我狗命（）\n以及吃完可乐定之后蹲下再站起来太好玩了，一直在玩这个，虽然可能会脑缺氧吧（） https://t.co/HLOSSXJDt1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2106021206474522624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToXIQ1agAAE31U.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2106021206440939521",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToXIQtaEAEwFH8.jpg",
+        "width": 614
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106021206474522624",
+            "3_2106021206440939521"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106021221641101352",
+        "created_at": "2026-10-02T13:59:21.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:59:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106021221641101352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HLOSSXJDt1",
+              "end": 76,
+              "expanded_url": "https://x.com/YangDowond/status/2106021221641101352/photo/1",
+              "media_key": "3_2106021206474522624",
+              "start": 53,
+              "url": "https://t.co/HLOSSXJDt1"
+            },
+            {
+              "display_url": "pic.x.com/HLOSSXJDt1",
+              "end": 76,
+              "expanded_url": "https://x.com/YangDowond/status/2106021221641101352/photo/1",
+              "media_key": "3_2106021206440939521",
+              "start": 53,
+              "url": "https://t.co/HLOSSXJDt1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106021221641101352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106021206474522624"
+          },
+          {
+            "media_key": "3_2106021206440939521"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "阿片戒断可乐定就我狗命（）\n以及吃完可乐定之后蹲下再站起来太好玩了，一直在玩这个，虽然可能会脑缺氧吧（） https://t.co/HLOSSXJDt1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106021221641101352",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 325,
+          "like_count": 520,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 832
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
