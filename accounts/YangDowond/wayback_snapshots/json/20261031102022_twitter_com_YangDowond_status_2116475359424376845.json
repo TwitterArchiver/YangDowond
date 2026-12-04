@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116475349102202880"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364234",
+          "name": "Samsung "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10026230384",
+          "name": "Samsung Galaxy"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cell phones",
+          "id": "848920700073123840",
+          "name": "Cell Phones"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      }
+    ],
+    "conversation_id": "2116418353908895989",
+    "created_at": "2026-10-31T10:20:22.000Z",
+    "display_text_range": [
+      12,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:20:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116475359424376845"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2015838578337820672",
+          "start": 0,
+          "username": "Luna_vvvuu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/b7yeRyt6vZ",
+          "end": 168,
+          "expanded_url": "https://x.com/YangDowond/status/2116475359424376845/photo/1",
+          "media_key": "3_2116475349102202880",
+          "start": 145,
+          "url": "https://t.co/b7yeRyt6vZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116475359424376845",
+    "in_reply_to_user_id": "2015838578337820672",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116475349102202880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116473011536847029",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Luna_vvvuu au比us严格多了，你们开阿普这种s8药品得向州卫生厅申请啊（说起来au把阿普唑仑弄成和芬太尼一类的s8就离谱），美国这边找有DEA许可的医生就可以开，电子处方全国联网只要不跨州骗药然后去CVS取药就可以了\n国内就松的多，基本上随便点菜的，图里是我一次开的药量（） https://t.co/b7yeRyt6vZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2116475349102202880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV87Hc8bkAABJpU.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116475349102202880"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10026230384",
+              "name": "Samsung Galaxy"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cell phones",
+              "id": "848920700073123840",
+              "name": "Cell Phones"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2116418353908895989",
+        "created_at": "2026-10-31T10:20:22.000Z",
+        "display_text_range": [
+          12,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:20:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116475359424376845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2015838578337820672",
+              "start": 0,
+              "username": "Luna_vvvuu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/b7yeRyt6vZ",
+              "end": 168,
+              "expanded_url": "https://x.com/YangDowond/status/2116475359424376845/photo/1",
+              "media_key": "3_2116475349102202880",
+              "start": 145,
+              "url": "https://t.co/b7yeRyt6vZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116475359424376845",
+        "in_reply_to_user_id": "2015838578337820672",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116475349102202880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116473011536847029",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Luna_vvvuu au比us严格多了，你们开阿普这种s8药品得向州卫生厅申请啊（说起来au把阿普唑仑弄成和芬太尼一类的s8就离谱），美国这边找有DEA许可的医生就可以开，电子处方全国联网只要不跨州骗药然后去CVS取药就可以了\n国内就松的多，基本上随便点菜的，图里是我一次开的药量（） https://t.co/b7yeRyt6vZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015838578337820672",
+        "conversation_id": "2116418353908895989",
+        "created_at": "2026-10-31T10:11:02.000Z",
+        "display_text_range": [
+          12,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:11:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116473011536847029"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116473011536847029",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116455664977588261",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond au就是规则很严 各种方面 最后要约上专科医生才有可能开 走完这一套流程钱没了 时间没了 最后还可能得到让你多运动的建议一条 我不知道美国怎么开的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116475359424376845",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 381,
+          "like_count": 606,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 1109
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T17:25:44.000Z",
+        "description": "精神病大集合体\n长居澳洲\n普瑞巴林的仆人\n顺直和粉红颁发毕业证 🏳️‍🌈",
+        "id": "2015838578337820672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116473011536847029",
+        "name": "Luna",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112340786172116992/pgAH2l_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 117,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 83
+        },
+        "url": "",
+        "username": "Luna_vvvuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

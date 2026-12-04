@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2121927134348448109",
+    "created_at": "2026-11-15T11:23:46.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:23:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121927134348448109"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/eliteresearchu…",
+          "end": 117,
+          "expanded_url": "https://twitter.com/eliteresearchus/status/2121647029604540818",
+          "start": 94,
+          "url": "https://t.co/5MPHkPgUe7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121927134348448109",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "来自武田制药的Orzeyful，食欲素2型受体激动剂，DEA终于定调了它的管制等级，放入了附表4，和bzd们放在了一起，和那几个用于助眠的食欲素受体拮抗剂，也就是那几个雷生，也是一个等级\n不过国内倒是对于雷生类管制松一些，之前苏沃雷生进了精二但过了一段时间又拿出来了，DEA也在拟定提案把它们下调到附表5，和普瑞巴林（乐瑞卡）一个等级"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121647029604540818",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "来自武田制药的Orzeyful，食欲素2型受体激动剂，DEA终于定调了它的管制等级，放入了附表4，和bzd们放在了一起，和那几个用于助眠的食欲素受体拮抗剂，也就是那几个雷生，也是一个等级 https://t.co/5MPHkPgUe7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2038,
+        "media_key": "3_2121647026253316096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGaurqXwAA_Rb8.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121647026257403904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGaurrWIAANKi6.jpg",
+        "width": 1184
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2121927134348448109",
+        "created_at": "2026-11-15T11:23:46.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121927134348448109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eliteresearchu…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/eliteresearchus/status/2121647029604540818",
+              "start": 94,
+              "url": "https://t.co/5MPHkPgUe7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121927134348448109",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "来自武田制药的Orzeyful，食欲素2型受体激动剂，DEA终于定调了它的管制等级，放入了附表4，和bzd们放在了一起，和那几个用于助眠的食欲素受体拮抗剂，也就是那几个雷生，也是一个等级\n不过国内倒是对于雷生类管制松一些，之前苏沃雷生进了精二但过了一段时间又拿出来了，DEA也在拟定提案把它们下调到附表5，和普瑞巴林（乐瑞卡）一个等级"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121647029604540818",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来自武田制药的Orzeyful，食欲素2型受体激动剂，DEA终于定调了它的管制等级，放入了附表4，和bzd们放在了一起，和那几个用于助眠的食欲素受体拮抗剂，也就是那几个雷生，也是一个等级 https://t.co/5MPHkPgUe7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121647026253316096",
+            "3_2121647026257403904"
+          ]
+        },
+        "author_id": "1969158203733602304",
+        "conversation_id": "2121647029604540818",
+        "created_at": "2026-11-14T16:50:44.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:50:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121647029604540818"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bqwvf3IDQ1",
+              "end": 297,
+              "expanded_url": "https://x.com/EliteresearchUS/status/2121647029604540818/photo/1",
+              "media_key": "3_2121647026253316096",
+              "start": 274,
+              "url": "https://t.co/bqwvf3IDQ1"
+            },
+            {
+              "display_url": "pic.x.com/bqwvf3IDQ1",
+              "end": 297,
+              "expanded_url": "https://x.com/EliteresearchUS/status/2121647029604540818/photo/2",
+              "media_key": "3_2121647026257403904",
+              "start": 274,
+              "url": "https://t.co/bqwvf3IDQ1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121647029604540818",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121647026253316096"
+          },
+          {
+            "media_key": "3_2121647026257403904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Orzeyful finally hit the market…. \n\nFor $16,000 a month…\n\nThe actual chemical is Oveporexton, it’s a selective OX2R agonist designed to turn on wakefulness through orexin! What’s interesting is the effects look to be much more potent than modafinil! This is the opposite of Seltorexant, Lemborexant and Daridorexant. So now we have drugs that can safely keep up driven and alert during the day and then safely put us into a deep sleep!\n\nIdk who can afford this but i’d love to hear how it actually feels, till then ill stick to my peasant stimulants😂"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 138,
+          "impression_count": 18458,
+          "like_count": 200,
+          "quote_count": 3,
+          "reply_count": 12,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "Orzeyful finally hit the market…. \n\nFor $16,000 a month…\n\nThe actual chemical is Oveporexton, it’s a selective OX2R agonist designed to turn on wakefulness through orexin! What’s interesting is the effects look to be much more potent than modafinil! This is the opposite of https://t.co/bqwvf3IDQ1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2121927134348448109",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 664,
+          "following_count": 382,
+          "like_count": 700,
+          "listed_count": 1,
+          "media_count": 190,
+          "tweet_count": 1257
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-19T21:57:15.000Z",
+        "description": "Small Molecule Lover🔬\nUse code Research10 to save 10%",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "eliteresearchusa.com",
+                "end": 23,
+                "expanded_url": "https://eliteresearchusa.com",
+                "start": 0,
+                "url": "https://t.co/ssINEp4Hk2"
+              }
+            ]
+          }
+        },
+        "id": "1969158203733602304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121647029604540818",
+        "name": "Elite Research USA",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1969158203733602304/1794413445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095276221261037572/IqdYnMt__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5332,
+          "following_count": 55,
+          "like_count": 654,
+          "listed_count": 23,
+          "media_count": 81,
+          "tweet_count": 314
+        },
+        "url": "https://t.co/ssINEp4Hk2",
+        "username": "EliteresearchUS",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

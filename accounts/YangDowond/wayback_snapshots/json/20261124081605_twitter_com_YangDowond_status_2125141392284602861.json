@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2125137833912578165",
+    "created_at": "2026-11-24T08:16:05.000Z",
+    "display_text_range": [
+      10,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T09:16:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125141392284602861"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125141392284602861",
+    "in_reply_to_user_id": "1454495858083307521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125137833912578165",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab 理论上来讲是不行的，但是之前小睦试过貌似通过大剂量口服可以让其中一部分硬撑过代谢冲进血脑屏障"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2125137833912578165",
+        "created_at": "2026-11-24T08:16:05.000Z",
+        "display_text_range": [
+          10,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:16:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125141392284602861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125141392284602861",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125137833912578165",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab 理论上来讲是不行的，但是之前小睦试过貌似通过大剂量口服可以让其中一部分硬撑过代谢冲进血脑屏障"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1454495858083307521",
+        "conversation_id": "2125137833912578165",
+        "created_at": "2026-11-24T08:01:57.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:01:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125137833912578165"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125137833912578165",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "右美托咪定能不能直接口服啊……弄来弄去好麻烦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2125141392284602861",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 391,
+          "like_count": 740,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1302
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "锡/锡锡/小锡 友一切 Mtx 2? 人生失败 精神错乱\n真心碎碎念… 负能 🔪 💊 低精力 欢迎互fo交友 \n死者为大 你让让我 防丢:@Sendaikaren\n\n焦虑是主菜 我的生命是调料",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 69,
+                "username": "Sendaikaren"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tatewa1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tatewa1",
+                "start": 0,
+                "url": "https://t.co/uTTlaadaIn"
+              }
+            ]
+          }
+        },
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "location": "一只会上网的琉璃蛱蝶",
+        "most_recent_tweet_id": "2125140363019182084",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "2100137256354742486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 1086,
+          "like_count": 43621,
+          "listed_count": 4,
+          "media_count": 294,
+          "tweet_count": 6325
+        },
+        "url": "https://t.co/uTTlaadaIn",
+        "username": "BBY16lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

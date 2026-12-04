@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2122135528225333339",
+    "created_at": "2026-11-16T07:30:05.000Z",
+    "display_text_range": [
+      13,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:30:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122230711617015838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086703565448564736",
+          "start": 0,
+          "username": "You_Takashi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122230711617015838",
+    "in_reply_to_user_id": "2086703565448564736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122193971506225414",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@You_Takashi 用于压制精神分裂阳性反应与双相1型躁狂发作的急性激越"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2122135528225333339",
+        "created_at": "2026-11-16T07:30:05.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122230711617015838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086703565448564736",
+              "start": 0,
+              "username": "You_Takashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122230711617015838",
+        "in_reply_to_user_id": "2086703565448564736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122193971506225414",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@You_Takashi 用于压制精神分裂阳性反应与双相1型躁狂发作的急性激越"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2122135528225333339",
+        "created_at": "2026-11-16T05:04:05.000Z",
+        "display_text_range": [
+          12,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122193971506225414"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122193971506225414",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 50,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122135528225333339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 唯一想到的使用场景是针对精神病院里疯的不行的那种病人直接来一针"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2122230711617015838",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 666,
+          "following_count": 383,
+          "like_count": 701,
+          "listed_count": 1,
+          "media_count": 191,
+          "tweet_count": 1263
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜Re HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122228372482961835",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3167,
+          "following_count": 48,
+          "like_count": 2209,
+          "listed_count": 3,
+          "media_count": 142,
+          "tweet_count": 1797
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

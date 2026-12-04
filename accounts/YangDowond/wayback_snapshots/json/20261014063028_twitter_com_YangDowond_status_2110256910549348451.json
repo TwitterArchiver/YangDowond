@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2110241760706433264",
+    "created_at": "2026-10-14T06:30:28.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T07:30:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110256910549348451"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1811772776858157061",
+          "start": 0,
+          "username": "hana_chan0000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110256910549348451",
+    "in_reply_to_user_id": "1811772776858157061",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110241760706433264",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hana_chan0000 嗯造抑制剂，看见抑制剂就走不动道了（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2110241760706433264",
+        "created_at": "2026-10-14T06:30:28.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:30:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110256910549348451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1811772776858157061",
+              "start": 0,
+              "username": "hana_chan0000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110256910549348451",
+        "in_reply_to_user_id": "1811772776858157061",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110241760706433264",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hana_chan0000 嗯造抑制剂，看见抑制剂就走不动道了（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811772776858157061",
+        "conversation_id": "2110241760706433264",
+        "created_at": "2026-10-14T05:30:16.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110241760706433264"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110241760706433264",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于抑制剂：\n苯二氮卓😋😋呀咪呀咪\n苯巴比妥😋😋呀咪呀咪\nz drugs 😋😋呀咪呀咪\n加巴喷丁类😋😋呀咪呀咪\n阿片类😋😋呀咪呀咪"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2110256910549348451",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 353,
+          "like_count": 563,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 966
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T14:41:22.000Z",
+        "description": "ftx/OD/ED/代词随意，LGBTQ友好，是chy药商！！\n很温良欢迎和我扩列交友😘😘请积极加我tg群组🥺\n恋人： @yangyv_huntun /🕯 @Mercydrugs1  /闺蜜 @noshiro427 /公主殿下 @AllforOverdose 群组⬇️⬇️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 60,
+                "username": "yangyv_huntun"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "Mercydrugs1"
+              },
+              {
+                "end": 107,
+                "start": 96,
+                "username": "noshiro427"
+              },
+              {
+                "end": 129,
+                "start": 114,
+                "username": "AllforOverdose"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+TReakHsTdWk5Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+TReakHsTdWk5ZTQ1",
+                "start": 0,
+                "url": "https://t.co/IxQSOq119W"
+              }
+            ]
+          }
+        },
+        "id": "1811772776858157061",
+        "is_identity_verified": false,
+        "location": "Neptune",
+        "most_recent_tweet_id": "2110241760706433264",
+        "name": "后现代橄榄油",
+        "pinned_tweet_id": "2055229535470367067",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811772776858157061/1789722052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062789350874890240/plgLA5bj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 215,
+          "like_count": 959,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 272
+        },
+        "url": "https://t.co/IxQSOq119W",
+        "username": "hana_chan0000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

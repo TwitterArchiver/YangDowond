@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2117264214423380274",
+    "created_at": "2026-11-02T16:53:37.000Z",
+    "display_text_range": [
+      21,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T17:53:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117299100173709393"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1737447648536506368",
+          "start": 0,
+          "username": "_AngelDe_"
+        },
+        {
+          "end": 20,
+          "id": "2054196065172344832",
+          "start": 11,
+          "username": "GptRainy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117299100173709393",
+    "in_reply_to_user_id": "1737447648536506368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117298660937789911",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_AngelDe_ @GptRainy 好图。偷了（）\n其实当时还没有强阿片耐受，刚一打我就吐了，我甚至没来得及去体会一下欣快感（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1427,
+        "media_key": "3_2117298647662759936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIn5vFakAAws7V.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2117264214423380274",
+        "created_at": "2026-11-02T16:53:37.000Z",
+        "display_text_range": [
+          21,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:53:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117299100173709393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1737447648536506368",
+              "start": 0,
+              "username": "_AngelDe_"
+            },
+            {
+              "end": 20,
+              "id": "2054196065172344832",
+              "start": 11,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117299100173709393",
+        "in_reply_to_user_id": "1737447648536506368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117298660937789911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_AngelDe_ @GptRainy 好图。偷了（）\n其实当时还没有强阿片耐受，刚一打我就吐了，我甚至没来得及去体会一下欣快感（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117298647662759936"
+          ]
+        },
+        "author_id": "1737447648536506368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117264214423380274",
+        "created_at": "2026-11-02T16:51:52.000Z",
+        "display_text_range": [
+          22,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:51:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117298660937789911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            },
+            {
+              "end": 21,
+              "id": "2054196065172344832",
+              "start": 12,
+              "username": "GptRainy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dUwSenO8gq",
+              "end": 52,
+              "expanded_url": "https://x.com/_AngelDe_/status/2117298660937789911/photo/1",
+              "media_key": "3_2117298647662759936",
+              "start": 29,
+              "url": "https://t.co/dUwSenO8gq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117298660937789911",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117298647662759936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117282896662925376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond @GptRainy 纪念也挺酷的 https://t.co/dUwSenO8gq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2117299100173709393",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 389,
+          "like_count": 628,
+          "listed_count": 0,
+          "media_count": 175,
+          "tweet_count": 1157
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T12:25:36.000Z",
+        "description": "反正我们都会在地狱相见",
+        "id": "1737447648536506368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117298996704411803",
+        "name": "AngelDeus",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737447648536506368/1791731387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832578462164643840/ELvt_My1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 166,
+          "like_count": 5260,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 792
+        },
+        "url": "",
+        "username": "_AngelDe_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117290715722232140",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2243,
+          "following_count": 1004,
+          "like_count": 3806,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 2074
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2116470285956448745",
+    "created_at": "2026-10-31T11:10:54.000Z",
+    "display_text_range": [
+      14,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:10:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116488076235358397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1797143402347479040",
+          "start": 0,
+          "username": "reisenuinab4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116488076235358397",
+    "in_reply_to_user_id": "1797143402347479040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116470285956448745",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@reisenuinab4 其实鼻吸xanax等于口服（）\n因为xanax脂溶性太强了，鼻黏膜其实不吸收的，只是吸到食道然后口服了（）\n这方面最好的其实是应该鼻吸咪达唑仑，因为在体外咪达唑仑水溶性强（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116470285956448745",
+        "created_at": "2026-10-31T11:10:54.000Z",
+        "display_text_range": [
+          14,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:10:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116488076235358397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1797143402347479040",
+              "start": 0,
+              "username": "reisenuinab4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116488076235358397",
+        "in_reply_to_user_id": "1797143402347479040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116470285956448745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@reisenuinab4 其实鼻吸xanax等于口服（）\n因为xanax脂溶性太强了，鼻黏膜其实不吸收的，只是吸到食道然后口服了（）\n这方面最好的其实是应该鼻吸咪达唑仑，因为在体外咪达唑仑水溶性强（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1797143402347479040",
+        "conversation_id": "2116470285956448745",
+        "created_at": "2026-10-31T10:00:12.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116470285956448745"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116470285956448745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 134,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "还想作死，今天晚上再次尝试一下鼻吸阿普唑仑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116488076235358397",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 385,
+          "like_count": 611,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 1113
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T05:49:33.000Z",
+        "description": "call me 優曇華。如果你想吃刀削面或平壤槟榔，我会随时在永远亭等你。\n我推：小花衣こっこ，佐藤日向",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chemlogix.org",
+                "end": 23,
+                "expanded_url": "http://chemlogix.org",
+                "start": 0,
+                "url": "https://t.co/VekUHXIMKt"
+              }
+            ]
+          }
+        },
+        "id": "1797143402347479040",
+        "is_identity_verified": false,
+        "location": "红金路102号",
+        "most_recent_tweet_id": "2116470285956448745",
+        "name": "优昙华U·1n4bA(💊代)",
+        "pinned_tweet_id": "2116187376003452995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797143402347479040/1793438706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116459221567057920/uKShKrcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 920,
+          "following_count": 933,
+          "like_count": 10042,
+          "listed_count": 3,
+          "media_count": 499,
+          "tweet_count": 3121
+        },
+        "url": "https://t.co/VekUHXIMKt",
+        "username": "reisenuinab4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

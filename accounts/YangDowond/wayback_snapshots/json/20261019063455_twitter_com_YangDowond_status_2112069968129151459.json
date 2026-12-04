@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112069957525917697"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2112069968129151459",
+    "created_at": "2026-10-19T06:34:55.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:34:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112069968129151459"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CdxxdAyc8B",
+          "end": 107,
+          "expanded_url": "https://x.com/YangDowond/status/2112069968129151459/photo/1",
+          "media_key": "3_2112069957525917697",
+          "start": 84,
+          "url": "https://t.co/CdxxdAyc8B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112069968129151459",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112069957525917697"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "哇哦，这篇文章说的就是就是NCT00481312（MIDEX）和NCT00479661（PRODEX）实验啊，由芬兰Orion制药亲自主导实施的两项大型三期临床试验！\n这两场大型三期临床证明了：在轻中度镇静区间，右美托咪定的控场稳定度与咪达唑仑、丙泊酚打成平手；咪达唑仑及其活性代谢物在体内严重蓄积拖延脱机；而右美不抑制呼吸且代谢无蓄积，大幅缩短带管时间；哪怕对比同样代谢极快的丙泊酚，右美由于拔管前无需停药的特性，依然让患者提前整整一天拔掉了呼吸管；激活蓝斑核a2受体模拟的是生理性 N2/N3睡眠，不破坏海马体与皮层微环路，患者一叫就醒、能点头摇头指认疼痛部位，谵妄率大幅降低\n但也暴露了核心短板（封顶效应）： 就算加到1.4微克/千克/小时仍有约10%–14%的患者单靠右美按不住剧烈躁动，证实其无法替代丙泊酚完成深度镇静\n这项研究发表之后可是重磅炸弹级别的，成功突破了此前FDA仅仅批准了这个药但使用的诸多限制条件\n从1997年没有NCT试验编号的W97-245，到后来写进各大教科书的这两项NCT00481312（MIDEX）和NCT00479661（PRODEX），右美托咪定靠着这几场实打实的硬仗，才从一个原本在芬兰给动物打麻药的兽医分子（美托咪定）的右旋异构体，真正变成了全球手术室和ICU里的主力镇静药"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哇哦，这篇文章说的就是就是NCT00481312（MIDEX）和NCT00479661（PRODEX）实验啊，由芬兰Orion制药亲自主导实施的两项大型三期临床试验！ https://t.co/CdxxdAyc8B"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112069957525917697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-Ub6cbUAEX6Q-.jpg",
+        "width": 1106
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112069957525917697"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2112069968129151459",
+        "created_at": "2026-10-19T06:34:55.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:34:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112069968129151459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CdxxdAyc8B",
+              "end": 107,
+              "expanded_url": "https://x.com/YangDowond/status/2112069968129151459/photo/1",
+              "media_key": "3_2112069957525917697",
+              "start": 84,
+              "url": "https://t.co/CdxxdAyc8B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112069968129151459",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112069957525917697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "哇哦，这篇文章说的就是就是NCT00481312（MIDEX）和NCT00479661（PRODEX）实验啊，由芬兰Orion制药亲自主导实施的两项大型三期临床试验！\n这两场大型三期临床证明了：在轻中度镇静区间，右美托咪定的控场稳定度与咪达唑仑、丙泊酚打成平手；咪达唑仑及其活性代谢物在体内严重蓄积拖延脱机；而右美不抑制呼吸且代谢无蓄积，大幅缩短带管时间；哪怕对比同样代谢极快的丙泊酚，右美由于拔管前无需停药的特性，依然让患者提前整整一天拔掉了呼吸管；激活蓝斑核a2受体模拟的是生理性 N2/N3睡眠，不破坏海马体与皮层微环路，患者一叫就醒、能点头摇头指认疼痛部位，谵妄率大幅降低\n但也暴露了核心短板（封顶效应）： 就算加到1.4微克/千克/小时仍有约10%–14%的患者单靠右美按不住剧烈躁动，证实其无法替代丙泊酚完成深度镇静\n这项研究发表之后可是重磅炸弹级别的，成功突破了此前FDA仅仅批准了这个药但使用的诸多限制条件\n从1997年没有NCT试验编号的W97-245，到后来写进各大教科书的这两项NCT00481312（MIDEX）和NCT00479661（PRODEX），右美托咪定靠着这几场实打实的硬仗，才从一个原本在芬兰给动物打麻药的兽医分子（美托咪定）的右旋异构体，真正变成了全球手术室和ICU里的主力镇静药"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哇哦，这篇文章说的就是就是NCT00481312（MIDEX）和NCT00479661（PRODEX）实验啊，由芬兰Orion制药亲自主导实施的两项大型三期临床试验！ https://t.co/CdxxdAyc8B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2112069968129151459",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 483,
+          "following_count": 355,
+          "like_count": 566,
+          "listed_count": 0,
+          "media_count": 150,
+          "tweet_count": 983
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

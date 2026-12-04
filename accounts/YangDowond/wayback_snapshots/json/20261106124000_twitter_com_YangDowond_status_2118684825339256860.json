@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2118541980070449279",
+    "created_at": "2026-11-06T12:40:00.000Z",
+    "display_text_range": [
+      18,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:40:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118684825339256860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3158498574",
+          "start": 0,
+          "username": "fox_laoy"
+        },
+        {
+          "end": 17,
+          "id": "2034502237662363648",
+          "start": 10,
+          "username": "BG5JKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118684825339256860",
+    "in_reply_to_user_id": "3158498574",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118563495600095559",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fox_laoy @BG5JKN 是荷兰的欧加农，后来被先灵葆雅收购，先灵葆雅又被默沙东收购，默沙东后来整合了一些过专利的仿制药成立一个部门让其独立然后又给了它欧加农的名字（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2118541980070449279",
+        "created_at": "2026-11-06T12:40:00.000Z",
+        "display_text_range": [
+          18,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118684825339256860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3158498574",
+              "start": 0,
+              "username": "fox_laoy"
+            },
+            {
+              "end": 17,
+              "id": "2034502237662363648",
+              "start": 10,
+              "username": "BG5JKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118684825339256860",
+        "in_reply_to_user_id": "3158498574",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118563495600095559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fox_laoy @BG5JKN 是荷兰的欧加农，后来被先灵葆雅收购，先灵葆雅又被默沙东收购，默沙东后来整合了一些过专利的仿制药成立一个部门让其独立然后又给了它欧加农的名字（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3158498574",
+        "conversation_id": "2118541980070449279",
+        "created_at": "2026-11-06T04:37:53.000Z",
+        "display_text_range": [
+          8,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118563495600095559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2034502237662363648",
+              "start": 0,
+              "username": "BG5JKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118563495600095559",
+        "in_reply_to_user_id": "2034502237662363648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 795,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118541980070449279",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BG5JKN 这么便宜啊，米氮平的原研是哪个呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2118684825339256860",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 612,
+          "following_count": 395,
+          "like_count": 656,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1190
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-04-16T04:07:26.000Z",
+        "description": "影视人| 猫奴 | 大叔 | 比较反差 | 喜欢说怪话发怪图｜厌世嫉俗\n最近没心情拍人像了",
+        "id": "3158498574",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2118647548097544650",
+        "name": "foxlaoy",
+        "pinned_tweet_id": "2105283919902093427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3158498574/1675394411",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717398142176645120/d38_Q412_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7928,
+          "following_count": 6516,
+          "like_count": 58793,
+          "listed_count": 24,
+          "media_count": 5532,
+          "tweet_count": 39371
+        },
+        "url": "",
+        "username": "fox_laoy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T05:28:33.000Z",
+        "description": "“你愿意做我的森田必胜吗”\n\nINFP",
+        "id": "2034502237662363648",
+        "is_identity_verified": false,
+        "location": "江西省精神卫生中心",
+        "most_recent_tweet_id": "2118633666935218387",
+        "name": "夜阑墨清凛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034502237662363648/1776062094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043578570673688576/2g7Y-HaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 165,
+          "like_count": 908,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "BG5JKN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

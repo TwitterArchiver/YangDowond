@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2119188890124955771",
+    "created_at": "2026-11-08T00:11:30.000Z",
+    "display_text_range": [
+      17,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:11:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119221234663834010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        },
+        {
+          "end": 16,
+          "id": "1959893383633358848",
+          "start": 9,
+          "username": "Cbscfe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119221234663834010",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119188890124955771",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 @Cbscfe 齐鲁的包装风格都挺统一的，甚至连他们的注射液包装也是这个风格"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2119188878968156160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjfDrba8AAiQyZ.jpg",
+        "width": 3060
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2119188890124955771",
+        "created_at": "2026-11-08T00:11:30.000Z",
+        "display_text_range": [
+          17,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119221234663834010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            },
+            {
+              "end": 16,
+              "id": "1959893383633358848",
+              "start": 9,
+              "username": "Cbscfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119221234663834010",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119188890124955771",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 @Cbscfe 齐鲁的包装风格都挺统一的，甚至连他们的注射液包装也是这个风格"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119188878968156160"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2119188890124955771",
+        "created_at": "2026-11-07T22:02:58.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T23:02:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119188890124955771"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kwV8AOPyYa",
+              "end": 60,
+              "expanded_url": "https://x.com/gscdrd3/status/2119188890124955771/photo/1",
+              "media_key": "3_2119188878968156160",
+              "start": 37,
+              "url": "https://t.co/kwV8AOPyYa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119188890124955771",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119188878968156160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 442,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "去药店买药看到几盒长的很像pr80的药，一时间有点恍惚，唉亡妻回忆录的来 https://t.co/kwV8AOPyYa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2119221234663834010",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 621,
+          "following_count": 377,
+          "like_count": 672,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 1210
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "来自河南驻马店，喜欢bbc戴锁和做题，幻想找个黑爹牛走自己对象，雷：跨性别同性恋支黑反贼目田腊左粉红蜘蛛黑人皇汉回民，几乎是处男  不是mtf",
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119210243825774821",
+        "name": "网调且骚爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 584,
+          "like_count": 547,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 613
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T08:19:40.000Z",
+        "description": "马斯克我错了，让把我账号改成恐龙吧\n---\nCbscfe？\nRe啊。。。见到别人的样子总是让我想起你\n\nMinecraft\"指令师\" 不会多少就是\n冷知识 头像颜色有#CB5CFE\n---\n死鱼被水推着游\n\n(sync)\n---\n不健全，情绪不稳定，不割，OD，面基无伤人记录，有安全风险",
+        "id": "1959893383633358848",
+        "is_identity_verified": false,
+        "location": "minecraft:the_end",
+        "most_recent_tweet_id": "2119215755422257450",
+        "name": "Cbscfe",
+        "pinned_tweet_id": "1983726692716966013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959893383633358848/1786816926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980093920013918208/69qMwGpP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 1038,
+          "like_count": 30652,
+          "listed_count": 3,
+          "media_count": 335,
+          "tweet_count": 10670
+        },
+        "url": "",
+        "username": "Cbscfe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

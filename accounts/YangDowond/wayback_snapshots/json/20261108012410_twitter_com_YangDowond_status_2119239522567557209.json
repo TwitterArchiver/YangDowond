@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119239512069136385",
+        "3_2119239512090103808"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2119239522567557209",
+    "created_at": "2026-11-08T01:24:10.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T02:24:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119239522567557209"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YE4mXjPdQx",
+          "end": 133,
+          "expanded_url": "https://x.com/YangDowond/status/2119239522567557209/photo/1",
+          "media_key": "3_2119239512069136385",
+          "start": 110,
+          "url": "https://t.co/YE4mXjPdQx"
+        },
+        {
+          "display_url": "pic.x.com/YE4mXjPdQx",
+          "end": 133,
+          "expanded_url": "https://x.com/YangDowond/status/2119239522567557209/photo/1",
+          "media_key": "3_2119239512090103808",
+          "start": 110,
+          "url": "https://t.co/YE4mXjPdQx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119239522567557209",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119239512069136385"
+      },
+      {
+        "media_key": "3_2119239512090103808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "想了一下，介绍吗啡家族的文之前发了第一部分，但如果不了解吗啡本身的结构和各个位点，单凭看文字估计是很像想象的出来到底在分子结构哪里做了改变了，所以先来简要介绍一下吗啡自身结构的五个环\n吗啡的五环⻣架（ABCDE）包括：\nA环（左上⻆苯环）：芳⾹环，是插⼊μ-阿⽚受体（MOR）疏⽔⼝袋的核⼼锚点\nB环（中间的环⼰烷环）与C环（左下⻆的环⼰烯环）：A、B、C三环拼在⼀起构成菲核 （Phenanthrene）\nD环（右侧带氮原⼦的六元哌啶环）： 以垂直于平⾯的⽴体⻆度架在⻣架上⽅，构成典型T型三维构象\nE环（左侧中间带氧原⼦的五元四氢呋喃环）： 即连接在C4和C5之间的4,5-环氧桥（-O-），⽤来把整个五环骨架死死锁成刚性结构\n而把吗啡的E环去掉就是吗啡喃（图2）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "想了一下，介绍吗啡家族的文之前发了第一部分，但如果不了解吗啡本身的结构和各个位点，单凭看文字估计是很像想象的出来到底在分子结构哪里做了改变了，所以先来简要介绍一下吗啡自身结构的五个环\n吗啡的五环⻣架（ABCDE）包括： https://t.co/YE4mXjPdQx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 761,
+        "media_key": "3_2119239512069136385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWkNG6baYAEADso.jpg",
+        "width": 827
+      },
+      {
+        "height": 1566,
+        "media_key": "3_2119239512090103808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWkNG6gaUAAFjdO.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119239512069136385",
+            "3_2119239512090103808"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2119239522567557209",
+        "created_at": "2026-11-08T01:24:10.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T02:24:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119239522567557209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YE4mXjPdQx",
+              "end": 133,
+              "expanded_url": "https://x.com/YangDowond/status/2119239522567557209/photo/1",
+              "media_key": "3_2119239512069136385",
+              "start": 110,
+              "url": "https://t.co/YE4mXjPdQx"
+            },
+            {
+              "display_url": "pic.x.com/YE4mXjPdQx",
+              "end": 133,
+              "expanded_url": "https://x.com/YangDowond/status/2119239522567557209/photo/1",
+              "media_key": "3_2119239512090103808",
+              "start": 110,
+              "url": "https://t.co/YE4mXjPdQx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119239522567557209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119239512069136385"
+          },
+          {
+            "media_key": "3_2119239512090103808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "想了一下，介绍吗啡家族的文之前发了第一部分，但如果不了解吗啡本身的结构和各个位点，单凭看文字估计是很像想象的出来到底在分子结构哪里做了改变了，所以先来简要介绍一下吗啡自身结构的五个环\n吗啡的五环⻣架（ABCDE）包括：\nA环（左上⻆苯环）：芳⾹环，是插⼊μ-阿⽚受体（MOR）疏⽔⼝袋的核⼼锚点\nB环（中间的环⼰烷环）与C环（左下⻆的环⼰烯环）：A、B、C三环拼在⼀起构成菲核 （Phenanthrene）\nD环（右侧带氮原⼦的六元哌啶环）： 以垂直于平⾯的⽴体⻆度架在⻣架上⽅，构成典型T型三维构象\nE环（左侧中间带氧原⼦的五元四氢呋喃环）： 即连接在C4和C5之间的4,5-环氧桥（-O-），⽤来把整个五环骨架死死锁成刚性结构\n而把吗啡的E环去掉就是吗啡喃（图2）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想了一下，介绍吗啡家族的文之前发了第一部分，但如果不了解吗啡本身的结构和各个位点，单凭看文字估计是很像想象的出来到底在分子结构哪里做了改变了，所以先来简要介绍一下吗啡自身结构的五个环\n吗啡的五环⻣架（ABCDE）包括： https://t.co/YE4mXjPdQx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2119239522567557209",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 621,
+          "following_count": 377,
+          "like_count": 672,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 1211
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

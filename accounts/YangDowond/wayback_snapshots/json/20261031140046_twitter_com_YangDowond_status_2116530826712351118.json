@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2116525887621681464",
+    "created_at": "2026-10-31T14:00:46.000Z",
+    "display_text_range": [
+      0,
+      148
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T15:00:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116530826712351118"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116530826712351118",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "顺便一提这个药片上的钢印，在力奥来素的产品线里，10 mg规格被分配了模具代码 K | J，而25mg的规格（没错，其实巴氯芬是有这个规格的，只不过国内没批）则被分配了模具代码 U | R\n同样的钢印代码体系也留在了汽巴-嘉基的其他传世名药上—比如利他林（Ritalin，哌甲酯）压着CG与A | B，得理多（Tegretol，卡马西平）压着CG与G | K"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116525887621681464",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "顺便一提这个药片上的钢印，在力奥来素的产品线里，10 mg规格被分配了模具代码 K | J，而25mg的规格（没错，其实巴氯芬是有这个规格的，只不过国内没批）则被分配了模具代码 U | R\n同样的钢印代码体系也留在了汽巴-嘉基的其他传世名药上—比如利他林（Ritalin，哌甲酯）压着CG与A |"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 738,
+        "media_key": "3_2116524110474047488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9ndvNa8AAxQAc.jpg",
+        "width": 1385
+      },
+      {
+        "height": 286,
+        "media_key": "3_2116524110482382848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9ndvPaIAAeClb.png",
+        "width": 1290
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2116524145307738112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9nfw-a4AAh-zb.jpg",
+        "width": 3024
+      },
+      {
+        "height": 3225,
+        "media_key": "3_2116524202471940096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9njF7bYAAyCuM.jpg",
+        "width": 2419
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116525887621681464",
+        "created_at": "2026-10-31T14:00:46.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116530826712351118"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116530826712351118",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "顺便一提这个药片上的钢印，在力奥来素的产品线里，10 mg规格被分配了模具代码 K | J，而25mg的规格（没错，其实巴氯芬是有这个规格的，只不过国内没批）则被分配了模具代码 U | R\n同样的钢印代码体系也留在了汽巴-嘉基的其他传世名药上—比如利他林（Ritalin，哌甲酯）压着CG与A | B，得理多（Tegretol，卡马西平）压着CG与G | K"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116525887621681464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "顺便一提这个药片上的钢印，在力奥来素的产品线里，10 mg规格被分配了模具代码 K | J，而25mg的规格（没错，其实巴氯芬是有这个规格的，只不过国内没批）则被分配了模具代码 U | R\n同样的钢印代码体系也留在了汽巴-嘉基的其他传世名药上—比如利他林（Ritalin，哌甲酯）压着CG与A |"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116524110474047488",
+            "3_2116524110482382848",
+            "3_2116524145307738112",
+            "3_2116524202471940096"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2116525887621681464",
+        "created_at": "2026-10-31T13:41:09.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:41:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116525887621681464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pu0SyVjgL8",
+              "end": 190,
+              "expanded_url": "https://x.com/YangDowond/status/2116525887621681464/photo/1",
+              "media_key": "3_2116524110474047488",
+              "start": 167,
+              "url": "https://t.co/Pu0SyVjgL8"
+            },
+            {
+              "display_url": "pic.x.com/Pu0SyVjgL8",
+              "end": 190,
+              "expanded_url": "https://x.com/YangDowond/status/2116525887621681464/photo/1",
+              "media_key": "3_2116524110482382848",
+              "start": 167,
+              "url": "https://t.co/Pu0SyVjgL8"
+            },
+            {
+              "display_url": "pic.x.com/Pu0SyVjgL8",
+              "end": 190,
+              "expanded_url": "https://x.com/YangDowond/status/2116525887621681464/photo/1",
+              "media_key": "3_2116524145307738112",
+              "start": 167,
+              "url": "https://t.co/Pu0SyVjgL8"
+            },
+            {
+              "display_url": "pic.x.com/Pu0SyVjgL8",
+              "end": 190,
+              "expanded_url": "https://x.com/YangDowond/status/2116525887621681464/photo/1",
+              "media_key": "3_2116524202471940096",
+              "start": 167,
+              "url": "https://t.co/Pu0SyVjgL8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116525887621681464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116524110474047488"
+          },
+          {
+            "media_key": "3_2116524110482382848"
+          },
+          {
+            "media_key": "3_2116524145307738112"
+          },
+          {
+            "media_key": "3_2116524202471940096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这篇发表于 1978 年《Neuropharmacology》（英国精神药理学会会议论文集）的经典短篇论文，由瑞士汽巴-嘉基（Ciba-Geigy，即诺华制药的前身）研究部的A. Delini-Stula和 A. Vassout撰写，通过精妙的脑区损毁与核团微注射实验，在GABA-B受体尚未被正式命名（1980年才由 Norman Bowery发现并命名）的历史节点上，提前从行为药理学层面证明了巴氯芬与经典GABA-A激动剂蝇蕈醇作用于截然不同的脑内受体与神经环路\n其中两位论文作者都是女性哦，A. Delini-Stula后来还跳槽到了罗氏制药（）\n我会翻译这篇论文的全文的，并且我们之后很长一段时间的文章都会聊关于GABA系统和相关药物的，等把GABA系统聊得差不多了咱们再开别的系列（）\n而且时至今日，哪怕诺华已经把原研巴氯芬，也就是力奥来素的商标和专利完全出售了，但当你不管是出于治疗肌张力过高的病痛还是想要和普瑞巴林联用增强爽感的目的，当你取出一粒巴氯芬药片除了在背面的KJ表示药效之外，你仍然能从正面看到代表汽巴-嘉基（Ciba-Geigy）的CG字母，从某种方面来说，汽巴-嘉基也好，山德士也好，她们的灵魂确实留在诺华，留在她们曾经缔造的这些生物化学奇迹上了！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这篇发表于 1978 年《Neuropharmacology》（英国精神药理学会会议论文集）的经典短篇论文，由瑞士汽巴-嘉基（Ciba-Geigy，即诺华制药的前身）研究部的A. Delini-Stula和 A. Vassout撰写，通过精妙的脑区损毁与核团微注射实验，在GABA-B受体尚未被正式命名（1980年才由 Norman https://t.co/Pu0SyVjgL8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116530826712351118",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589,
+          "following_count": 386,
+          "like_count": 611,
+          "listed_count": 0,
+          "media_count": 169,
+          "tweet_count": 1119
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

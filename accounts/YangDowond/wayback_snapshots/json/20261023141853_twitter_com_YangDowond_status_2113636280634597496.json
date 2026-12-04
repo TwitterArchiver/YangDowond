@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2113436875033858309",
+    "created_at": "2026-10-23T14:18:53.000Z",
+    "display_text_range": [
+      15,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:18:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113636280634597496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2108187072851046400",
+          "start": 0,
+          "username": "Yuki1161_pain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113636280634597496",
+    "in_reply_to_user_id": "2108187072851046400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113436875033858309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pain 岐哥好，好长时间不见了啊！\n可惜我舟早就退坑了，要不然还能扩个列呢（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2113436861142327296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVRvoLOa4AA4DAz.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2113436875033858309",
+        "created_at": "2026-10-23T14:18:53.000Z",
+        "display_text_range": [
+          15,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:18:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113636280634597496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2108187072851046400",
+              "start": 0,
+              "username": "Yuki1161_pain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113636280634597496",
+        "in_reply_to_user_id": "2108187072851046400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113436875033858309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pain 岐哥好，好长时间不见了啊！\n可惜我舟早就退坑了，要不然还能扩个列呢（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113436861142327296"
+          ]
+        },
+        "author_id": "2108187072851046400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2113436875033858309",
+        "created_at": "2026-10-23T01:06:31.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T02:06:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113436875033858309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l9Wy2KbrVR",
+              "end": 66,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2113436875033858309/photo/1",
+              "media_key": "3_2113436861142327296",
+              "start": 43,
+              "url": "https://t.co/l9Wy2KbrVR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113436875033858309",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113436861142327296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 275,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "明日方舟官服来人\n早已逝去之人#3771\n满潜专九祥子 满潜专九望\n另外特蕾西娅牛批 https://t.co/l9Wy2KbrVR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2113636280634597496",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 505,
+          "following_count": 356,
+          "like_count": 573,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 1013
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n反人類..../LGBTQ+全友好/欢迎探讨交流\n岐九目/無🐱📷💊🔪🩸/成分複雜致歉/男\n和戀人 @cecey33 共號中不定時出沒/⬇️⬇️⬇️↓↓↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 63,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2113604404150689978",
+        "name": "岐哥，梦想哭了⁹#心宿二",
+        "pinned_tweet_id": "2113431487714578455",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1792749231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112795335500455936/RGzR11lB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261,
+          "following_count": 256,
+          "like_count": 189,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 309
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

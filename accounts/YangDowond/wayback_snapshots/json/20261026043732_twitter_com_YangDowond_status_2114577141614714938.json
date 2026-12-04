@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2114327795254112262",
+    "created_at": "2026-10-26T04:37:32.000Z",
+    "display_text_range": [
+      15,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T05:37:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114577141614714938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2108187072851046400",
+          "start": 0,
+          "username": "Yuki1161_pain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114577141614714938",
+    "in_reply_to_user_id": "2108187072851046400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114327795254112262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pain 已经感受到pr耐受的恐怖性了，但对我来说更恐怖的是巴氯芬激动GABA-B的耐受爬升速度，G偶联蛋白级联放大和c AMP的爬升速度堪称恐怖，且戒断会有脑子被摁在砂纸上的感觉…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 915,
+        "media_key": "3_2114327787444326400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeZ66VbUAA3g2W.jpg",
+        "width": 1030
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2114327795254112262",
+        "created_at": "2026-10-26T04:37:32.000Z",
+        "display_text_range": [
+          15,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T05:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114577141614714938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2108187072851046400",
+              "start": 0,
+              "username": "Yuki1161_pain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114577141614714938",
+        "in_reply_to_user_id": "2108187072851046400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114327795254112262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pain 已经感受到pr耐受的恐怖性了，但对我来说更恐怖的是巴氯芬激动GABA-B的耐受爬升速度，G偶联蛋白级联放大和c AMP的爬升速度堪称恐怖，且戒断会有脑子被摁在砂纸上的感觉…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114327787444326400"
+          ]
+        },
+        "author_id": "2108187072851046400",
+        "conversation_id": "2114327795254112262",
+        "created_at": "2026-10-25T12:06:43.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:06:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114327795254112262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wfy0Ibgn2G",
+              "end": 155,
+              "expanded_url": "https://x.com/Yuki1161_pain/status/2114327795254112262/photo/1",
+              "media_key": "3_2114327787444326400",
+              "start": 132,
+              "url": "https://t.co/wfy0Ibgn2G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114327795254112262",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114327787444326400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 442,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "是的pr的耐受升的非常快，建议至少隔3天以上再次服用，如果感觉药效太弱了你可以配20mg巴氯芬作为辅助，但请别超过40mg否测会肌痉挛，解决方式是同时使用1t的bzd类抗惊厥会很舒适\n\n其次可以别叫我老师，我只是根据自身联用报告经历给出建议，叫我岐哥或者小岐就好 https://t.co/wfy0Ibgn2G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2114577141614714938",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 357,
+          "like_count": 574,
+          "listed_count": 0,
+          "media_count": 156,
+          "tweet_count": 1020
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n反人類..../LGBTQ+全友好/欢迎探讨交流\n岐哥九世/無🐱📷💊🔪🩸/成分複雜致歉/\n和戀人小策策 @cecey33 共號中不定時出沒/⬇️⬇️⬇️↓↓↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 66,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2114568488409067530",
+        "name": "岐哥⁹#心宿二",
+        "pinned_tweet_id": "2114329203479056546",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1792749231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112795335500455936/RGzR11lB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 271,
+          "like_count": 219,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 346
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

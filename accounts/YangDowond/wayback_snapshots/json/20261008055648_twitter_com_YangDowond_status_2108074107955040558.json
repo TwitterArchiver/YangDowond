@@ -1,0 +1,549 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107859000616452096"
+      ],
+      "media_source_tweet_id": [
+        "2107859803016204726"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Breaking News",
+          "id": "1047084549396549632",
+          "name": "Ongoing news stories"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1352676864007958528",
+          "name": "Nobel Prize"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2108074107955040558",
+    "created_at": "2026-10-08T05:56:48.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T06:56:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108074107955040558"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2059995305538621440",
+          "start": 3,
+          "username": "yumeng0721"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IGCeqGtOMn",
+          "end": 131,
+          "expanded_url": "https://x.com/yumeng0721/status/2107859803016204726/video/1",
+          "media_key": "13_2107859000616452096",
+          "start": 108,
+          "url": "https://t.co/IGCeqGtOMn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108074107955040558",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2107859000616452096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107859803016204726",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yumeng0721: 2026诺奖·手性\n\n许多生命分子都存在两个互为镜像的版本，就像人的左手和右手。它们看起来几乎一样，却可能拥有完全不同的性质。更奇怪的是，生命中的许多重要分子，却几乎只选择其中一种。 https://t.co/IGCeqGtOMn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 146500,
+        "height": 720,
+        "media_key": "13_2107859000616452096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107859000616452096/img/svrvYZcu00JHPJal.jpg",
+        "public_metrics": {
+          "view_count": 16
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107859000616452096/vid/avc1/480x270/Frvg1uxlhJ7c8C5s.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107859000616452096/vid/avc1/640x360/S4BrlJ0CCNIJtUsa.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107859000616452096/vid/avc1/1280x720/BmZG8bltccc0bvS3.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107859000616452096/pl/DqYc8Pd23uqTrPAp.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107859000616452096"
+          ],
+          "media_source_tweet_id": [
+            "2107859803016204726"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Breaking News",
+              "id": "1047084549396549632",
+              "name": "Ongoing news stories"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1352676864007958528",
+              "name": "Nobel Prize"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2108074107955040558",
+        "created_at": "2026-10-08T05:56:48.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:56:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108074107955040558"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2059995305538621440",
+              "start": 3,
+              "username": "yumeng0721"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IGCeqGtOMn",
+              "end": 131,
+              "expanded_url": "https://x.com/yumeng0721/status/2107859803016204726/video/1",
+              "media_key": "13_2107859000616452096",
+              "start": 108,
+              "url": "https://t.co/IGCeqGtOMn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108074107955040558",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107859000616452096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107859803016204726",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yumeng0721: 2026诺奖·手性\n\n许多生命分子都存在两个互为镜像的版本，就像人的左手和右手。它们看起来几乎一样，却可能拥有完全不同的性质。更奇怪的是，生命中的许多重要分子，却几乎只选择其中一种。 https://t.co/IGCeqGtOMn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107859000616452096"
+          ]
+        },
+        "author_id": "2059995305538621440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Breaking News",
+              "id": "1047084549396549632",
+              "name": "Ongoing news stories"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1352676864007958528",
+              "name": "Nobel Prize"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2107859803016204726",
+        "created_at": "2026-10-07T15:45:13.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:45:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107859803016204726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IGCeqGtOMn",
+              "end": 115,
+              "expanded_url": "https://x.com/yumeng0721/status/2107859803016204726/video/1",
+              "media_key": "13_2107859000616452096",
+              "start": 92,
+              "url": "https://t.co/IGCeqGtOMn"
+            },
+            {
+              "display_url": "x.com/NobelPrize/sta…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/NobelPrize/status/2107769910742987075",
+              "start": 116,
+              "url": "https://t.co/7uwGW8SCNt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107859803016204726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107859000616452096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107769910742987075",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2026诺奖·手性\n\n许多生命分子都存在两个互为镜像的版本，就像人的左手和右手。它们看起来几乎一样，却可能拥有完全不同的性质。更奇怪的是，生命中的许多重要分子，却几乎只选择其中一种。 https://t.co/IGCeqGtOMn https://t.co/7uwGW8SCNt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2108074107955040558",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 450,
+          "following_count": 350,
+          "like_count": 550,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 935
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T13:49:39.000Z",
+        "description": "玩乐，性爱与嗑药。新精神活性物質（NPS）及藥物，神經保護試劑研究。精神分析創作。孤岛频道https://t.co/CiJSCHCi8i",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Guisland",
+                "end": 68,
+                "expanded_url": "http://t.me/Guisland",
+                "start": 45,
+                "url": "https://t.co/CiJSCHCi8i"
+              }
+            ]
+          }
+        },
+        "id": "2059995305538621440",
+        "is_identity_verified": false,
+        "location": "彼境之方",
+        "most_recent_tweet_id": "2107984939300077660",
+        "name": "Meng",
+        "pinned_tweet_id": "2100457279275380999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059995305538621440/1779976756",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059996427330473984/N9hfl1U5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 199,
+          "like_count": 209,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "yumeng0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

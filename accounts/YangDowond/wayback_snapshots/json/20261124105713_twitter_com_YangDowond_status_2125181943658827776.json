@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2125181943658827776",
+    "created_at": "2026-11-24T10:57:13.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T11:57:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125181943658827776"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jrsbxmt/status…",
+          "end": 96,
+          "expanded_url": "https://twitter.com/jrsbxmt/status/2125044528373813409",
+          "start": 73,
+          "url": "https://t.co/nVC1RgeF13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125181943658827776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125044528373813409",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "利奈唑胺 美罗培南\n同时不幸的是我用过一次美罗培南（）\n但比起抗生素，我更想知道，同好们有没有在医院被用过两性霉素B这种核弹级别的抗真菌药的呢？ https://t.co/nVC1RgeF13"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1107,
+        "media_key": "3_2125044520459149312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2su33boAA-y2M.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2125181943658827776",
+        "created_at": "2026-11-24T10:57:13.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:57:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125181943658827776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jrsbxmt/status…",
+              "end": 96,
+              "expanded_url": "https://twitter.com/jrsbxmt/status/2125044528373813409",
+              "start": 73,
+              "url": "https://t.co/nVC1RgeF13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125181943658827776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125044528373813409",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "利奈唑胺 美罗培南\n同时不幸的是我用过一次美罗培南（）\n但比起抗生素，我更想知道，同好们有没有在医院被用过两性霉素B这种核弹级别的抗真菌药的呢？ https://t.co/nVC1RgeF13"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125044520459149312"
+          ]
+        },
+        "author_id": "1402907472474431488",
+        "conversation_id": "2125044528373813409",
+        "created_at": "2026-11-24T01:51:11.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T02:51:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125044528373813409"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fape6xLztz",
+              "end": 61,
+              "expanded_url": "https://x.com/jrsbxmt/status/2125044528373813409/photo/1",
+              "media_key": "3_2125044520459149312",
+              "start": 38,
+              "url": "https://t.co/Fape6xLztz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125044528373813409",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125044520459149312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 43554,
+          "like_count": 364,
+          "quote_count": 3,
+          "reply_count": 24,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "等你用到万古霉素，这些限制级的抗生素的时候，你就知道啥叫道高一尺魔高一丈了 https://t.co/Fape6xLztz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2125181943658827776",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 391,
+          "like_count": 742,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1306
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-10T08:36:27.000Z",
+        "description": "币圈老登｜合约玩家｜WEB3撸毛\n搞笑段子 | 日常生活分享｜吃瓜群众\n两性 | 感情 | 体制内 | 搞笑视频 | 碎碎念",
+        "id": "1402907472474431488",
+        "is_identity_verified": false,
+        "location": "HongKong",
+        "most_recent_tweet_id": "2125179457682210996",
+        "name": "京虫block",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1402907472474431488/1793205439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115483008207822849/biSFmeoU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8238,
+          "following_count": 6266,
+          "like_count": 9764,
+          "listed_count": 10,
+          "media_count": 1110,
+          "tweet_count": 15412
+        },
+        "url": "",
+        "username": "jrsbxmt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

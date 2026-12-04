@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2118382501798490265",
+    "created_at": "2026-11-06T02:39:32.000Z",
+    "display_text_range": [
+      14,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:39:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118533714242318381"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2000851058873262080",
+          "start": 0,
+          "username": "chengxi31415"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118533714242318381",
+    "in_reply_to_user_id": "2000851058873262080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118382501798490265",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chengxi31415 任何剂量都不能，其药理学原理决定了它是绝大部分是巴氯芬作用，而普瑞作用只是相当微弱的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2118382501798490265",
+        "created_at": "2026-11-06T02:39:32.000Z",
+        "display_text_range": [
+          14,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:39:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118533714242318381"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2000851058873262080",
+              "start": 0,
+              "username": "chengxi31415"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118533714242318381",
+        "in_reply_to_user_id": "2000851058873262080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118382501798490265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chengxi31415 任何剂量都不能，其药理学原理决定了它是绝大部分是巴氯芬作用，而普瑞作用只是相当微弱的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000851058873262080",
+        "conversation_id": "2118382501798490265",
+        "created_at": "2026-11-05T16:38:40.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118382501798490265"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118382501798490265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "菲尼布特该吃多少才能到那种pr混合巴氯芬的感觉而不是纯巴氯芬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2118533714242318381",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 394,
+          "like_count": 655,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1188
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-16T08:50:48.000Z",
+        "description": "我想你既然点进来了应该知道我是谁。我就是一个网友不喜欢你点点右上角屏蔽我就死了呀。我讲话很恶俗不喜欢那你不要看除非你打钱让我闭嘴。梦想是发财。",
+        "id": "2000851058873262080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118382501798490265",
+        "name": "【逃避的开端】",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2000851058873262080/1781297315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065537698992185344/eymuq-Yw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 347,
+          "like_count": 828,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 176
+        },
+        "url": "",
+        "username": "chengxi31415",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

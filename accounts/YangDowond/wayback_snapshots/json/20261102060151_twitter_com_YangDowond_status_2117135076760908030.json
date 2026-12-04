@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2117116075855003928",
+    "created_at": "2026-11-02T06:01:51.000Z",
+    "display_text_range": [
+      9,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T07:01:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117135076760908030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2032797418002231296",
+          "start": 0,
+          "username": "Zivenl_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117135076760908030",
+    "in_reply_to_user_id": "2032797418002231296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117116075855003928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zivenl_ 抽到别人给的烟了？neng能克服社恐实在是太棒了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2117116075855003928",
+        "created_at": "2026-11-02T06:01:51.000Z",
+        "display_text_range": [
+          9,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:01:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117135076760908030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2032797418002231296",
+              "start": 0,
+              "username": "Zivenl_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117135076760908030",
+        "in_reply_to_user_id": "2032797418002231296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117116075855003928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zivenl_ 抽到别人给的烟了？neng能克服社恐实在是太棒了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032797418002231296",
+        "conversation_id": "2117116075855003928",
+        "created_at": "2026-11-02T04:46:21.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T05:46:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117116075855003928"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117116075855003928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 147,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在厕所看到几个女生抽烟 我太想抽了 就去搭讪了 要了根烟抽 社恐让我我的手抖😓 但是吸上尼古丁让我感觉非常好非常舒服😌 抽完出去说明天给她们带我的烟 结果知道明天她们就出院了🥲"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2117135076760908030",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 388,
+          "like_count": 615,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1135
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T12:35:03.000Z",
+        "description": "人#\nwantless sufferless\n⋆˖°.⋆˚ ⊱𖥸⊰ ₒ˖°⊹❀🪷",
+        "id": "2032797418002231296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117131465045705207",
+        "name": "阿maymay",
+        "pinned_tweet_id": "2117069244261441680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032797418002231296/1791887167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101393257494347776/snUEOn10_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 153,
+          "like_count": 5187,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 900
+        },
+        "url": "",
+        "username": "Zivenl_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

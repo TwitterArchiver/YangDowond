@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2117804021201461742",
+    "created_at": "2026-11-04T05:27:49.000Z",
+    "display_text_range": [
+      17,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:27:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117851290068033742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1644914881668448265",
+          "start": 0,
+          "username": "xiaoyaodez51072"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117851290068033742",
+    "in_reply_to_user_id": "1644914881668448265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117804021201461742",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyaodez51072 又迫害我家哈基米😠你们都不要我就抱走哈基米啦（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1088,
+        "media_key": "3_2117784221867708416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPhh39aEAAVEc4.jpg",
+        "width": 1446
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2117804021201461742",
+        "created_at": "2026-11-04T05:27:49.000Z",
+        "display_text_range": [
+          17,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117851290068033742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1644914881668448265",
+              "start": 0,
+              "username": "xiaoyaodez51072"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117851290068033742",
+        "in_reply_to_user_id": "1644914881668448265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117804021201461742",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyaodez51072 又迫害我家哈基米😠你们都不要我就抱走哈基米啦（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117784221867708416"
+          ]
+        },
+        "author_id": "1644914881668448265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117804021201461742",
+        "created_at": "2026-11-04T02:20:00.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117804021201461742"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kG52OMNPoV",
+              "end": 51,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2117804021201461742/photo/1",
+              "media_key": "3_2117784221867708416",
+              "start": 28,
+              "url": "https://t.co/kG52OMNPoV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117804021201461742",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117784221867708416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 760,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "左青龙，右白虎，中间两个二百五。\n\n横批：卧龙凤雏 🤣 https://t.co/kG52OMNPoV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2117851290068033742",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 396,
+          "like_count": 647,
+          "listed_count": 0,
+          "media_count": 177,
+          "tweet_count": 1179
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-09T04:07:51.000Z",
+        "description": "AI 辅助二创｜有趣作品分享\n记录自己的 AI 使用体验，也聊日常里留下来的好用东西。\n这里是秋水的兴趣小角落。",
+        "id": "1644914881668448265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117851269687849196",
+        "name": "天宮 秋水",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644914881668448265/1793420191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116385990508187648/GRfqGLEz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6831,
+          "following_count": 6400,
+          "like_count": 17260,
+          "listed_count": 3,
+          "media_count": 865,
+          "tweet_count": 13460
+        },
+        "url": "",
+        "username": "xiaoyaodez51072",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

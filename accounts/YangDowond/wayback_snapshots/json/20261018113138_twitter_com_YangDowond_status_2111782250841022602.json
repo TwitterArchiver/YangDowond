@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111782243568177152",
+        "3_2111782243568168960"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2111445961230975204",
+    "created_at": "2026-10-18T11:31:38.000Z",
+    "display_text_range": [
+      15,
+      158
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:31:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111782250841022602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1519632988815839233",
+          "start": 0,
+          "username": "Anagennisi_DP"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SgCywhRmjA",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2111782250841022602/photo/1",
+          "media_key": "3_2111782243568177152",
+          "start": 159,
+          "url": "https://t.co/SgCywhRmjA"
+        },
+        {
+          "display_url": "pic.x.com/SgCywhRmjA",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2111782250841022602/photo/1",
+          "media_key": "3_2111782243568168960",
+          "start": 159,
+          "url": "https://t.co/SgCywhRmjA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111782250841022602",
+    "in_reply_to_user_id": "1519632988815839233",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111782243568177152"
+      },
+      {
+        "media_key": "3_2111782243568168960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111445961230975204",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anagennisi_DP 传统吗啡类阿片如吗啡、可待因和海洛因在C7和C8是碳碳单键，这个环比较僵硬，如果能加氢催化让它变成单键，环立马变得柔韧灵活，像软体动物一样严丝合缝地贴合miu受体的底部，亲和力与镇痛效价普遍翻上1.5–3倍，这就是二氢可待因和其代谢活性物二氢吗啡的道理，如图分别是可待因和二氢可待因（） https://t.co/SgCywhRmjA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1169,
+        "media_key": "3_2111782243568177152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6Owwbb0AAzENl.jpg",
+        "width": 1280
+      },
+      {
+        "height": 929,
+        "media_key": "3_2111782243568168960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6OwwbbsAAxMb7.jpg",
+        "width": 1280
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111445948429983744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1c5zabYAAfIRW.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111782243568177152",
+            "3_2111782243568168960"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2111445961230975204",
+        "created_at": "2026-10-18T11:31:38.000Z",
+        "display_text_range": [
+          15,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:31:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111782250841022602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1519632988815839233",
+              "start": 0,
+              "username": "Anagennisi_DP"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SgCywhRmjA",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2111782250841022602/photo/1",
+              "media_key": "3_2111782243568177152",
+              "start": 159,
+              "url": "https://t.co/SgCywhRmjA"
+            },
+            {
+              "display_url": "pic.x.com/SgCywhRmjA",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2111782250841022602/photo/1",
+              "media_key": "3_2111782243568168960",
+              "start": 159,
+              "url": "https://t.co/SgCywhRmjA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111782250841022602",
+        "in_reply_to_user_id": "1519632988815839233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111782243568177152"
+          },
+          {
+            "media_key": "3_2111782243568168960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111445961230975204",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anagennisi_DP 传统吗啡类阿片如吗啡、可待因和海洛因在C7和C8是碳碳单键，这个环比较僵硬，如果能加氢催化让它变成单键，环立马变得柔韧灵活，像软体动物一样严丝合缝地贴合miu受体的底部，亲和力与镇痛效价普遍翻上1.5–3倍，这就是二氢可待因和其代谢活性物二氢吗啡的道理，如图分别是可待因和二氢可待因（） https://t.co/SgCywhRmjA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111445948429983744"
+          ]
+        },
+        "author_id": "1519632988815839233",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111445961230975204",
+        "created_at": "2026-10-17T13:15:20.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111445961230975204"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CD5DNx9CLH",
+              "end": 41,
+              "expanded_url": "https://x.com/Anagennisi_DP/status/2111445961230975204/photo/1",
+              "media_key": "3_2111445948429983744",
+              "start": 18,
+              "url": "https://t.co/CD5DNx9CLH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111445961230975204",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111445948429983744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 5021,
+          "like_count": 133,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "阿片类初体验，\n21.14 42t https://t.co/CD5DNx9CLH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2111782250841022602",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 475,
+          "following_count": 354,
+          "like_count": 566,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 975
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T11:02:03.000Z",
+        "description": "",
+        "id": "1519632988815839233",
+        "is_identity_verified": false,
+        "location": "？？？",
+        "most_recent_tweet_id": "2111780466739298327",
+        "name": "Anagennisi...",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519632988815839233/1791052620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 653,
+          "like_count": 4279,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 769
+        },
+        "url": "",
+        "username": "Anagennisi_DP",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

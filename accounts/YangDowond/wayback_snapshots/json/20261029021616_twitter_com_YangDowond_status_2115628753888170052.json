@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2115516436261298284",
+    "created_at": "2026-10-29T02:16:16.000Z",
+    "display_text_range": [
+      13,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T03:16:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115628753888170052"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1641021166294044672",
+          "start": 0,
+          "username": "oluvbi99174"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115628753888170052",
+    "in_reply_to_user_id": "1641021166294044672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115516436261298284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oluvbi99174 抑制剂套餐，哪个内向社恐自闭的孩子会不喜欢去抑制的享受呢（\n我也喜欢抑制剂max（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2115516436261298284",
+        "created_at": "2026-10-29T02:16:16.000Z",
+        "display_text_range": [
+          13,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:16:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115628753888170052"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1641021166294044672",
+              "start": 0,
+              "username": "oluvbi99174"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115628753888170052",
+        "in_reply_to_user_id": "1641021166294044672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115516436261298284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oluvbi99174 抑制剂套餐，哪个内向社恐自闭的孩子会不喜欢去抑制的享受呢（\n我也喜欢抑制剂max（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641021166294044672",
+        "conversation_id": "2115516436261298284",
+        "created_at": "2026-10-28T18:49:57.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T19:49:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115516436261298284"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115516436261298284",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近迷恋上了酒精w/阿普唑仑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2115628753888170052",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 547,
+          "following_count": 375,
+          "like_count": 597,
+          "listed_count": 0,
+          "media_count": 164,
+          "tweet_count": 1069
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-29T10:15:25.000Z",
+        "description": "一天二十四小时都在睡觉就好了\n睡眠重度成瘾",
+        "id": "1641021166294044672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115517552017473852",
+        "name": "crybaby",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056531360756772864/M5falNAy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 441,
+          "like_count": 1901,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 262
+        },
+        "url": "",
+        "username": "oluvbi99174",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

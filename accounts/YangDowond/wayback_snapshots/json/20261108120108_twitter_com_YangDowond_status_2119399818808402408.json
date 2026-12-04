@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2119377024322273720",
+    "created_at": "2026-11-08T12:01:08.000Z",
+    "display_text_range": [
+      10,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:01:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119399818808402408"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "84137423",
+          "start": 0,
+          "username": "tindagui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119399818808402408",
+    "in_reply_to_user_id": "84137423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119399518462681422",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tindagui 这倒是，贵倒也说不上贵，Mercy之前给人报价200r40mg（不行，这个价格他是怎么绷住的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2119377024322273720",
+        "created_at": "2026-11-08T12:01:08.000Z",
+        "display_text_range": [
+          10,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:01:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119399818808402408"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "84137423",
+              "start": 0,
+              "username": "tindagui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119399818808402408",
+        "in_reply_to_user_id": "84137423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119399518462681422",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tindagui 这倒是，贵倒也说不上贵，Mercy之前给人报价200r40mg（不行，这个价格他是怎么绷住的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "84137423",
+        "conversation_id": "2119377024322273720",
+        "created_at": "2026-11-08T11:59:56.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:59:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119399518462681422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119399518462681422",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119398661121835515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 500/g挺便宜吧真假我就不知道了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2119399818808402408",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 627,
+          "following_count": 380,
+          "like_count": 676,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 1221
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-21T19:07:43.000Z",
+        "description": "💊\n没有回fo请私信\n喜欢塔菲自行避雷~\n如果冒犯到你请告诉我删掉那条推文",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tindagui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tindagui",
+                "start": 0,
+                "url": "https://t.co/NeSwQIgt5a"
+              }
+            ]
+          }
+        },
+        "id": "84137423",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119399518462681422",
+        "name": "我的悲傷是水做的",
+        "pinned_tweet_id": "2111840783846552066",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 350,
+          "like_count": 295,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 804
+        },
+        "url": "https://t.co/NeSwQIgt5a",
+        "username": "tindagui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2125554414694088891",
+    "created_at": "2026-11-25T11:51:33.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T12:51:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125558004158484480"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125558004158484480",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125554414694088891",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "鄙人在用苯佐卡因凝胶试图麻掉口腔溃疡有感（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 633,
+        "media_key": "3_2125554395849060353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX98dhtacAEw3er.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2125554414694088891",
+        "created_at": "2026-11-25T11:51:33.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:51:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125558004158484480"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125558004158484480",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125554414694088891",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "鄙人在用苯佐卡因凝胶试图麻掉口腔溃疡有感（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125554395849060353"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2125554414694088891",
+        "created_at": "2026-11-25T11:37:18.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T12:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125554414694088891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ndguxheOIx",
+              "end": 155,
+              "expanded_url": "https://x.com/YangDowond/status/2125554414694088891/photo/1",
+              "media_key": "3_2125554395849060353",
+              "start": 132,
+              "url": "https://t.co/ndguxheOIx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125554414694088891",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125554395849060353"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "人类历史上最早的局麻药，其实是可卡因，在1884年之前，外科医生手里只有乙醚、氯仿和笑气这些全身麻醉药—想拔颗牙或做个眼科小手术，要么让病人活生生硬扛，要么冒着窒息和剧烈呕吐的风险把人彻底放倒，直到 1859-1860 年，德国化学家阿尔伯特·尼曼（Albert Niemann）从古柯叶里提纯出可卡因晶体，并记录下“尝起来发苦、且会让舌头瞬间失去知觉”的奇异特性\n沉睡了二十多年后，1884年，维也纳总医院一位名不见经传的年轻眼科医生卡尔·科勒（Karl Koller）-他正好是精神分析大师，“抖音上永远的白毛正太”-弗洛伊德（Sigmund Freud）的好友兼同事，听弗洛伊德随口提到可卡因能让口腔麻木，灵光一闪，对着镜子往自己眼睛里滴了可卡因溶液，接着拿针头直直戳向自己的眼球：竟然一丝痛感都没有\n自1884年9月科勒在海德堡眼科学会上震惊全场之后，可卡因像野火一样迅速攻占了四大医学战场：眼科手术，耳鼻喉科，口腔科与外周神经阻滞以及椎管内腰麻，关于可卡因在椎管内麻醉的应用，还有一个小故事-\n1898 年，德国外科医生奥古斯特·比尔（August Bier）和助手希尔德布兰特（August Hildebrandt）在把可卡因打进脊髓蛛网膜下腔后，甚至上演了医学史上相当硬核的以身试药同时也是第一次脊髓麻醉-比尔亲自给助手打完腰麻，拿针把助手的大腿直扎到骨头、扯他的体毛、甚至把燃着的雪茄按灭在助手腿上，助手全程毫无痛觉，随后两人举杯畅饮庆祝\n第二天双双迎来了人类历史上第一次有记载的“腰穿后剧烈头痛”（）\n而在这之后人类的局麻则走向了两个不同的化合物类别方向-\n可卡因虽然神勇，但它成瘾性强、容易诱发冠脉痉挛和心律失常，于是德国化学家把可卡因的分子拆开，保留它的芳香亲脂端 + 中间连接链 + 叔胺亲水端三段式核心骨架，砍掉了致瘾的托烷环，分化出了现代局麻药的两大阵营：氨基酯类（Esters）和氨基酰胺类（Amides）\n这里给大家一个局麻药的药理学小口诀：看英文名里字母i的个数-除了 -caine里的那个i之外，前面不再带i的全是酯类，如Procaine、Tetracaine、Benzocaine，前面多带一个i的全是酰胺类，如 Lidocaine、Bupivacaine、Ropivacaine、Articaine\n至于局麻药的详细分类与单个介绍，那我们之后再聊（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人类历史上最早的局麻药，其实是可卡因，在1884年之前，外科医生手里只有乙醚、氯仿和笑气这些全身麻醉药—想拔颗牙或做个眼科小手术，要么让病人活生生硬扛，要么冒着窒息和剧烈呕吐的风险把人彻底放倒，直到 1859-1860 年，德国化学家阿尔伯特·尼曼（Albert https://t.co/ndguxheOIx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2125558004158484480",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 689,
+          "following_count": 392,
+          "like_count": 756,
+          "listed_count": 1,
+          "media_count": 197,
+          "tweet_count": 1317
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110732433738145793",
+        "3_2110732433813606400",
+        "3_2110732433721372673"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2110732441443070374",
+    "created_at": "2026-10-15T14:00:04.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:00:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110732441443070374"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/qR2kpQaGIu",
+          "end": 118,
+          "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+          "media_key": "3_2110732433738145793",
+          "start": 95,
+          "url": "https://t.co/qR2kpQaGIu"
+        },
+        {
+          "display_url": "pic.x.com/qR2kpQaGIu",
+          "end": 118,
+          "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+          "media_key": "3_2110732433813606400",
+          "start": 95,
+          "url": "https://t.co/qR2kpQaGIu"
+        },
+        {
+          "display_url": "pic.x.com/qR2kpQaGIu",
+          "end": 118,
+          "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+          "media_key": "3_2110732433721372673",
+          "start": 95,
+          "url": "https://t.co/qR2kpQaGIu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110732441443070374",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110732433738145793"
+      },
+      {
+        "media_key": "3_2110732433813606400"
+      },
+      {
+        "media_key": "3_2110732433721372673"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "还在苦于吃加巴喷丁碍于LAT1转运体的低效率与运转过载而导致的需要梯次服药以全部吸收而不是白白排泄掉？\n隆重为大家介绍来自Xenoport制药的加巴喷丁恩那卡比（图1，Gabapentin Enacarbil商品名Horizant），通过在加巴喷丁（图2）上接一条长酯链，完全避免了走LAT1这条慢车，而是转为了走肠道内广布的MCT-1和 SMVT转运体，完全没有吸收上限，吃多少进去多少，然后入血，分离，加巴喷丁直入大脑，然后，当当，药效到来！\n不过还是如大家所想，国内没批，只有美日批了这个药\n不过老规矩，CAS号奉上478296-72-9（）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "还在苦于吃加巴喷丁碍于LAT1转运体的低效率与运转过载而导致的需要梯次服药以全部吸收而不是白白排泄掉？\n隆重为大家介绍来自Xenoport制药的加巴喷丁恩那卡比（图1，Gabapentin https://t.co/qR2kpQaGIu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 463,
+        "media_key": "3_2110732433738145793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrT9yDboAEUwSw.jpg",
+        "width": 1280
+      },
+      {
+        "height": 620,
+        "media_key": "3_2110732433813606400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrT9yVbEAAQY_0.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1172,
+        "media_key": "3_2110732433721372673",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrT9x_bsAE-1zn.jpg",
+        "width": 1120
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110732433738145793",
+            "3_2110732433813606400",
+            "3_2110732433721372673"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2110732441443070374",
+        "created_at": "2026-10-15T14:00:04.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110732441443070374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qR2kpQaGIu",
+              "end": 118,
+              "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+              "media_key": "3_2110732433738145793",
+              "start": 95,
+              "url": "https://t.co/qR2kpQaGIu"
+            },
+            {
+              "display_url": "pic.x.com/qR2kpQaGIu",
+              "end": 118,
+              "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+              "media_key": "3_2110732433813606400",
+              "start": 95,
+              "url": "https://t.co/qR2kpQaGIu"
+            },
+            {
+              "display_url": "pic.x.com/qR2kpQaGIu",
+              "end": 118,
+              "expanded_url": "https://x.com/YangDowond/status/2110732441443070374/photo/1",
+              "media_key": "3_2110732433721372673",
+              "start": 95,
+              "url": "https://t.co/qR2kpQaGIu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110732441443070374",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110732433738145793"
+          },
+          {
+            "media_key": "3_2110732433813606400"
+          },
+          {
+            "media_key": "3_2110732433721372673"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "还在苦于吃加巴喷丁碍于LAT1转运体的低效率与运转过载而导致的需要梯次服药以全部吸收而不是白白排泄掉？\n隆重为大家介绍来自Xenoport制药的加巴喷丁恩那卡比（图1，Gabapentin Enacarbil商品名Horizant），通过在加巴喷丁（图2）上接一条长酯链，完全避免了走LAT1这条慢车，而是转为了走肠道内广布的MCT-1和 SMVT转运体，完全没有吸收上限，吃多少进去多少，然后入血，分离，加巴喷丁直入大脑，然后，当当，药效到来！\n不过还是如大家所想，国内没批，只有美日批了这个药\n不过老规矩，CAS号奉上478296-72-9（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "还在苦于吃加巴喷丁碍于LAT1转运体的低效率与运转过载而导致的需要梯次服药以全部吸收而不是白白排泄掉？\n隆重为大家介绍来自Xenoport制药的加巴喷丁恩那卡比（图1，Gabapentin https://t.co/qR2kpQaGIu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2110732441443070374",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 459,
+          "following_count": 352,
+          "like_count": 566,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 972
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

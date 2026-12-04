@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2125472375789789583",
+    "created_at": "2026-11-25T09:53:01.000Z",
+    "display_text_range": [
+      17,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:53:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125528173228286270"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1315403641289928704",
+          "start": 0,
+          "username": "SOVGmBbiDs0FlHP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125528173228286270",
+    "in_reply_to_user_id": "1315403641289928704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125472375789789583",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SOVGmBbiDs0FlHP phe的alpha2delta1通道阻滞效力比起pr来还是弱多了，而且叠剂量也不行，因为相对于这个作用它激动GABA-B效力要高得多，从这点上它倒是和它的瑞士亲戚-巴氯芬很像，不过巴氯芬通过增加氯原子把GABA-B这个方向上的效力发挥到了极致（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2125472375789789583",
+        "created_at": "2026-11-25T09:53:01.000Z",
+        "display_text_range": [
+          17,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:53:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125528173228286270"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1315403641289928704",
+              "start": 0,
+              "username": "SOVGmBbiDs0FlHP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125528173228286270",
+        "in_reply_to_user_id": "1315403641289928704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125472375789789583",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SOVGmBbiDs0FlHP phe的alpha2delta1通道阻滞效力比起pr来还是弱多了，而且叠剂量也不行，因为相对于这个作用它激动GABA-B效力要高得多，从这点上它倒是和它的瑞士亲戚-巴氯芬很像，不过巴氯芬通过增加氯原子把GABA-B这个方向上的效力发挥到了极致（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1315403641289928704",
+        "conversation_id": "2125472375789789583",
+        "created_at": "2026-11-25T06:11:18.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:11:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125472375789789583"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125472375789789583",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 300,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "等pr列管了大家就去吃菲尼布特吧🥰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2125528173228286270",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 687,
+          "following_count": 392,
+          "like_count": 756,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1315
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-11T21:27:49.000Z",
+        "description": "物质可以直接激动你的神秘体验",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+NOIEc1b5QzxmZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+NOIEc1b5QzxmZTFh",
+                "start": 0,
+                "url": "https://t.co/ZB6UuxqSZt"
+              }
+            ]
+          }
+        },
+        "id": "1315403641289928704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125472375789789583",
+        "name": "番茄🍅（rc有售",
+        "pinned_tweet_id": "2121293327257702600",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120710498702475264/TBpGYSL5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 46,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 113
+        },
+        "url": "https://t.co/ZB6UuxqSZt",
+        "username": "SOVGmBbiDs0FlHP",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

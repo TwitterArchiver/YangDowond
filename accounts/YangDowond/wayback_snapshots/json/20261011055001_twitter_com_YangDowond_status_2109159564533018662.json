@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2108936087636996549",
+    "created_at": "2026-10-11T05:50:01.000Z",
+    "display_text_range": [
+      15,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T06:50:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109159564533018662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2105850385646968832",
+          "start": 0,
+          "username": "yelanzi666992"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109159564533018662",
+    "in_reply_to_user_id": "2105850385646968832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108936087636996549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yelanzi666992 rc这一类的合成门槛还是太高了，很多都是化工厂拿货的二道贩子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2108936087636996549",
+        "created_at": "2026-10-11T05:50:01.000Z",
+        "display_text_range": [
+          15,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:50:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109159564533018662"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2105850385646968832",
+              "start": 0,
+              "username": "yelanzi666992"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109159564533018662",
+        "in_reply_to_user_id": "2105850385646968832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108936087636996549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yelanzi666992 rc这一类的合成门槛还是太高了，很多都是化工厂拿货的二道贩子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105850385646968832",
+        "conversation_id": "2108936087636996549",
+        "created_at": "2026-10-10T15:02:00.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T16:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108936087636996549"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108936087636996549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1052,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "遍地药商毒贩\n我真的觉得这个世界完蛋了\n这些人你说全是自制物质\n我不信\n太多人是二道贩子了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2109159564533018662",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 452,
+          "following_count": 352,
+          "like_count": 560,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 956
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T02:45:32.000Z",
+        "description": "烨篮子2.0\n大号@jy666992 永久封禁\n大生大死 苦尽甘来✝️\n莫愁前路无知己 天下谁人不识君\n我是真的友一切（除了真的低俗不尊重他人人格的）\n无共产主义安那其主义\nintp/温良阴狠老摩羯\n精神为上/爱与和平为上\nface book账号：yelena nell\ninstagram账号：yelenaskk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "jy666992"
+              }
+            ]
+          }
+        },
+        "id": "2105850385646968832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109126368416166349",
+        "name": "烨篮子（2世寻回中",
+        "pinned_tweet_id": "2108977020327923808",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105850385646968832/1791670297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108138403397357568/FEkh0mVN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 334,
+          "like_count": 776,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "yelanzi666992",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

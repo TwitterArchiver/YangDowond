@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2107456142913970549",
+    "created_at": "2026-10-07T00:06:58.000Z",
+    "display_text_range": [
+      14,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T01:06:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107623682659295580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1199354344501497856",
+          "start": 0,
+          "username": "silentparty1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107623682659295580",
+    "in_reply_to_user_id": "1199354344501497856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107622704086196238",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@silentparty1 在我身上体感还是很明显的，虽然副作用挺多的但是压那种过度兴奋的效果还是很明显的，比起副作用，还是谷氨酸反跳的神经毒性太恐怖（）\n对了，在知乎上看精神类物质的文章看到一个和大佬头像一样的，不知道是不是大佬（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2107456142913970549",
+        "created_at": "2026-10-07T00:06:58.000Z",
+        "display_text_range": [
+          14,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:06:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107623682659295580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1199354344501497856",
+              "start": 0,
+              "username": "silentparty1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107623682659295580",
+        "in_reply_to_user_id": "1199354344501497856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107622704086196238",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@silentparty1 在我身上体感还是很明显的，虽然副作用挺多的但是压那种过度兴奋的效果还是很明显的，比起副作用，还是谷氨酸反跳的神经毒性太恐怖（）\n对了，在知乎上看精神类物质的文章看到一个和大佬头像一样的，不知道是不是大佬（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1199354344501497856",
+        "conversation_id": "2107456142913970549",
+        "created_at": "2026-10-07T00:03:05.000Z",
+        "display_text_range": [
+          12,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107622704086196238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107622704086196238",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107621986965037091",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 啊！真的吗……其实这个自己只在自己身上有体感，还有机制推演。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼 \n弟弟@YuukiReina2023",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 6,
+                "username": "YuukiReina2023"
+              }
+            ]
+          }
+        },
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2107623682659295580",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 343,
+          "like_count": 537,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 904
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-26T15:49:50.000Z",
+        "description": "facing the dizzying light/想做个收集知识的八爪鱼/25年12月之前的点赞和推文是自己曾经的样子/国男，国男，国男/指路正经账号@silentparty5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 76,
+                "username": "silentparty5"
+              }
+            ]
+          }
+        },
+        "id": "1199354344501497856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107622704086196238",
+        "name": "夢原あかね",
+        "pinned_tweet_id": "2101910142027514204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1199354344501497856/1696773417",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029482269208125440/8CB2HPOi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 228,
+          "following_count": 496,
+          "like_count": 15665,
+          "listed_count": 1,
+          "media_count": 652,
+          "tweet_count": 4435
+        },
+        "url": "",
+        "username": "silentparty1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

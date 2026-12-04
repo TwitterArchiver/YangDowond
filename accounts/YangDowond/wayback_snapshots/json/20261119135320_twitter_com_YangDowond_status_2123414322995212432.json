@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2123285083499163764",
+    "created_at": "2026-11-19T13:53:20.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:53:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123414322995212432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1952608543028436992",
+          "start": 0,
+          "username": "excavationxioxi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123414322995212432",
+    "in_reply_to_user_id": "1952608543028436992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123285083499163764",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@excavationxioxi 李鹏，吓哭了（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2123285083499163764",
+        "created_at": "2026-11-19T13:53:20.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123414322995212432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1952608543028436992",
+              "start": 0,
+              "username": "excavationxioxi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123414322995212432",
+        "in_reply_to_user_id": "1952608543028436992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123285083499163764",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@excavationxioxi 李鹏，吓哭了（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1952608543028436992",
+        "conversation_id": "2123285083499163764",
+        "created_at": "2026-11-19T05:19:47.000Z",
+        "display_text_range": [
+          0,
+          231
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:19:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123285083499163764"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Amechan1alter/…",
+              "end": 255,
+              "expanded_url": "https://twitter.com/Amechan1alter/status/2123277802057470295",
+              "start": 232,
+              "url": "https://t.co/jj4DHdWn3E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123285083499163764",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 218,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123277802057470295",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "范晓辉 410482200301309351\n白利冉130123198907050029\n范栋甲  410482197101128252\n张敬严  410105200212030237\n李鹏  412727200210285730\n沙逸凡  410102200301290015\n张婷怡410105200303280063\n闫雯祺 410103200305220029\n訾丰丞410103200205260074\n买药自用开源，不是我开的我也不会\n瞎引用（被打） https://t.co/jj4DHdWn3E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2123414322995212432",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 668,
+          "following_count": 381,
+          "like_count": 706,
+          "listed_count": 1,
+          "media_count": 191,
+          "tweet_count": 1268
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-05T05:52:18.000Z",
+        "description": "",
+        "id": "1952608543028436992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123288688675426438",
+        "name": "现实的彼岸是幻梦里的水色天国",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1952608543028436992/1795081009",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123349771092185088/QmzyyW0x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 484,
+          "following_count": 4355,
+          "like_count": 3602,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "excavationxioxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

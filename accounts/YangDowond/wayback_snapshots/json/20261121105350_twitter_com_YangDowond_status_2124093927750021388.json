@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124093908812697600"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2124093927750021388",
+    "created_at": "2026-11-21T10:53:50.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T11:53:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124093927750021388"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fnuTZZbKxa",
+          "end": 102,
+          "expanded_url": "https://x.com/YangDowond/status/2124093927750021388/photo/1",
+          "media_key": "3_2124093908812697600",
+          "start": 79,
+          "url": "https://t.co/fnuTZZbKxa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124093927750021388",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124093908812697600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "阿片戒断中，交感神经过度兴奋ing，心率维持在100-110之间\n这次用的是恩华的右美托咪定，快速肌肉推注之后五分钟左右心率恢复至70次水平，心慌感完全消除 https://t.co/fnuTZZbKxa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2124093908812697600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpMJ_haEAAdlVy.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124093908812697600"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2124093927750021388",
+        "created_at": "2026-11-21T10:53:50.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:53:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124093927750021388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fnuTZZbKxa",
+              "end": 102,
+              "expanded_url": "https://x.com/YangDowond/status/2124093927750021388/photo/1",
+              "media_key": "3_2124093908812697600",
+              "start": 79,
+              "url": "https://t.co/fnuTZZbKxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124093927750021388",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124093908812697600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "阿片戒断中，交感神经过度兴奋ing，心率维持在100-110之间\n这次用的是恩华的右美托咪定，快速肌肉推注之后五分钟左右心率恢复至70次水平，心慌感完全消除 https://t.co/fnuTZZbKxa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2124093927750021388",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 672,
+          "following_count": 382,
+          "like_count": 709,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 1273
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

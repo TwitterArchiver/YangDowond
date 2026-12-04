@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2115144215042854985",
+    "created_at": "2026-10-29T07:49:59.000Z",
+    "display_text_range": [
+      14,
+      147
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T08:49:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115712736412004478"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090508242518487040",
+          "start": 0,
+          "username": "Raindropmuii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115712736412004478",
+    "in_reply_to_user_id": "2090508242518487040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "还真是，但联起来用更爽（\n说正经话，pr单独戒断用xanax确实可以，但如果玩pr的时候用了巴氯芬，然后用的剂量比较高的话单独靠xanax就不太行了，GABA-B受体耐受要不巴氯芬降低用量，要不就只能用菲尼布特了，但菲尼布特又有一点点pr的作用然后圈子就绕回来了（）\n我之前还试过阿片戒pr，然后最终很不巧把两者的戒断砸在一起了，会生不如死的（）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115144215042854985",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raindropmuii 还真是，但联起来用更爽（\n说正经话，pr单独戒断用xanax确实可以，但如果玩pr的时候用了巴氯芬，然后用的剂量比较高的话单独靠xanax就不太行了，GABA-B受体耐受要不巴氯芬降低用量，要不就只能用菲尼布特了，但菲尼布特又有一点点pr的作用然后圈子就绕回来了（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2115144215042854985",
+        "created_at": "2026-10-29T07:49:59.000Z",
+        "display_text_range": [
+          14,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115712736412004478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090508242518487040",
+              "start": 0,
+              "username": "Raindropmuii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115712736412004478",
+        "in_reply_to_user_id": "2090508242518487040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "还真是，但联起来用更爽（\n说正经话，pr单独戒断用xanax确实可以，但如果玩pr的时候用了巴氯芬，然后用的剂量比较高的话单独靠xanax就不太行了，GABA-B受体耐受要不巴氯芬降低用量，要不就只能用菲尼布特了，但菲尼布特又有一点点pr的作用然后圈子就绕回来了（）\n我之前还试过阿片戒pr，然后最终很不巧把两者的戒断砸在一起了，会生不如死的（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115144215042854985",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raindropmuii 还真是，但联起来用更爽（\n说正经话，pr单独戒断用xanax确实可以，但如果玩pr的时候用了巴氯芬，然后用的剂量比较高的话单独靠xanax就不太行了，GABA-B受体耐受要不巴氯芬降低用量，要不就只能用菲尼布特了，但菲尼布特又有一点点pr的作用然后圈子就绕回来了（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090508242518487040",
+        "conversation_id": "2115144215042854985",
+        "created_at": "2026-10-27T18:10:53.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T19:10:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115144215042854985"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115144215042854985",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1345,
+          "like_count": 32,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我发现Xanax可以戒PR，PR可以戒Xanax。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2115712736412004478",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 375,
+          "like_count": 601,
+          "listed_count": 0,
+          "media_count": 164,
+          "tweet_count": 1077
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T18:40:04.000Z",
+        "description": "@S4UFML",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 7,
+                "start": 0,
+                "username": "S4UFML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raindropmuii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raindropmuii",
+                "start": 0,
+                "url": "https://t.co/QjTwJgM8Ho"
+              }
+            ]
+          }
+        },
+        "id": "2090508242518487040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115704750469747089",
+        "name": "Ritsuka",
+        "pinned_tweet_id": "2114759117441274214",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090508242518487040/1791773858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114777589504163840/MWvwVq29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 320,
+          "like_count": 2498,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 1397
+        },
+        "url": "https://t.co/QjTwJgM8Ho",
+        "username": "Raindropmuii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

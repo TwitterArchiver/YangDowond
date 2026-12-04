@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2124102551998263479",
+    "created_at": "2026-11-21T11:35:40.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:35:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124104452684874208"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124104452684874208",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124102551998263479",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "对我想起来了，和喝碳酸饮料变味相同-也是碳酸酐酶被抑制的原因"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2124102525708283904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpT_j9aMAA1mDS.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2124102551998263479",
+        "created_at": "2026-11-21T11:35:40.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:35:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124104452684874208"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124104452684874208",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124102551998263479",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对我想起来了，和喝碳酸饮料变味相同-也是碳酸酐酶被抑制的原因"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124102525708283904"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2124102551998263479",
+        "created_at": "2026-11-21T11:28:06.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124102551998263479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gniF6TV4GY",
+              "end": 169,
+              "expanded_url": "https://x.com/YangDowond/status/2124102551998263479/photo/1",
+              "media_key": "3_2124102525708283904",
+              "start": 146,
+              "url": "https://t.co/gniF6TV4GY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124102551998263479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124102525708283904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "除去压阿片戒断的右美托咪定还吃了压普瑞巴林戒断，防谷氨酸反跳，抬高癫痫阈值的托吡酯，但这次不同于上一次吃，上次只吃了25mg也就是一片，这次足足吃了4片总计100mg，比起上次略微的让碳酸饮料变味，这次的问题可能就略微大那么一点点了-那就是非常剧烈的手脚和脸发麻，这个原理也是很简单的但我忘了（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "除去压阿片戒断的右美托咪定还吃了压普瑞巴林戒断，防谷氨酸反跳，抬高癫痫阈值的托吡酯，但这次不同于上一次吃，上次只吃了25mg也就是一片，这次足足吃了4片总计100mg，比起上次略微的让碳酸饮料变味，这次的问题可能就略微大那么一点点了-那就是非常剧烈的手脚和脸发麻，这个原理也是很简单的但我忘 https://t.co/gniF6TV4GY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2124104452684874208",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 672,
+          "following_count": 382,
+          "like_count": 711,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 1277
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

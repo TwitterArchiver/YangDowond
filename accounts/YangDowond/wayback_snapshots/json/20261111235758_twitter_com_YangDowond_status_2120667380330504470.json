@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2120667380330504470",
+    "created_at": "2026-11-11T23:57:58.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T00:57:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120667380330504470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 85,
+          "id": "1592697440343162880",
+          "start": 73,
+          "username": "akenohotaru"
+        },
+        {
+          "end": 136,
+          "id": "1423494052733874182",
+          "start": 120,
+          "username": "SaturnXVIII_Pan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120667380330504470",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 85,
+            "id": "1592697440343162880",
+            "start": 73,
+            "username": "akenohotaru"
+          },
+          {
+            "end": 136,
+            "id": "1423494052733874182",
+            "start": 120,
+            "username": "SaturnXVIII_Pan"
+          }
+        ]
+      },
+      "text": "昨天第二次使用2ml注射器打1161，进针深度比1ml注射器给力多了\n打了100mg，肌注，效力惊人，眼前昏暗到几乎看不到东西了，极度镇静\n然后给@akenohotaru 打视频，但老哥玩DXM玩得正起劲，估计上到第三高原了，遂将视频打给了@SaturnXVIII_Pan ，和老哥聊了一个多小时，一开始昏睡感极强后来减弱聊各种药，聊天过程中间我去柜子里找药还从椅子上摔下来了，尾巴骨疼，但也只疼了一下（）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨天第二次使用2ml注射器打1161，进针深度比1ml注射器给力多了\n打了100mg，肌注，效力惊人，眼前昏暗到几乎看不到东西了，极度镇静\n然后给@akenohotaru 打视频，但老哥玩DXM玩得正起劲，估计上到第三高原了，遂将视频打给了@SaturnXVIII_Pan"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2120667380330504470",
+        "created_at": "2026-11-11T23:57:58.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120667380330504470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 85,
+              "id": "1592697440343162880",
+              "start": 73,
+              "username": "akenohotaru"
+            },
+            {
+              "end": 136,
+              "id": "1423494052733874182",
+              "start": 120,
+              "username": "SaturnXVIII_Pan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120667380330504470",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 85,
+                "id": "1592697440343162880",
+                "start": 73,
+                "username": "akenohotaru"
+              },
+              {
+                "end": 136,
+                "id": "1423494052733874182",
+                "start": 120,
+                "username": "SaturnXVIII_Pan"
+              }
+            ]
+          },
+          "text": "昨天第二次使用2ml注射器打1161，进针深度比1ml注射器给力多了\n打了100mg，肌注，效力惊人，眼前昏暗到几乎看不到东西了，极度镇静\n然后给@akenohotaru 打视频，但老哥玩DXM玩得正起劲，估计上到第三高原了，遂将视频打给了@SaturnXVIII_Pan ，和老哥聊了一个多小时，一开始昏睡感极强后来减弱聊各种药，聊天过程中间我去柜子里找药还从椅子上摔下来了，尾巴骨疼，但也只疼了一下（）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天第二次使用2ml注射器打1161，进针深度比1ml注射器给力多了\n打了100mg，肌注，效力惊人，眼前昏暗到几乎看不到东西了，极度镇静\n然后给@akenohotaru 打视频，但老哥玩DXM玩得正起劲，估计上到第三高原了，遂将视频打给了@SaturnXVIII_Pan"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2120667380330504470",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 381,
+          "like_count": 681,
+          "listed_count": 1,
+          "media_count": 189,
+          "tweet_count": 1237
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T01:54:11.000Z",
+        "description": "只是个人的小垃圾站/中文、廣東話、日本語、Eng/坐标广州/ENTJ/友跨🤗/💊四年药圈老资历/神农尝百草在世/ASD/enjoy：去抑制、微躁狂、动力增强，解离，三高的幻，生理及心理欣快/音游爱好者/maimai/J-POP、ボカロ、Hardcore、ACG/喜欢研究生物化学药理/互fo",
+        "id": "1592697440343162880",
+        "is_identity_verified": false,
+        "location": "九龍城寨廟街叉燒檔閣樓地鋪",
+        "most_recent_tweet_id": "2120409362963587334",
+        "name": "蛍_ヨホタル",
+        "pinned_tweet_id": "1928846227791294534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1592697440343162880/1786898085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926727434595942400/rPrc1BdV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 231,
+          "like_count": 1563,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1369
+        },
+        "url": "",
+        "username": "akenohotaru",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-06T04:00:17.000Z",
+        "description": "Nothing ever lasts forever\n@Kuroneko450430❤️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 27,
+                "username": "Kuroneko450430"
+              }
+            ]
+          }
+        },
+        "id": "1423494052733874182",
+        "is_identity_verified": false,
+        "location": "Encke Gap, Rings of Saturn",
+        "most_recent_tweet_id": "2120572798099992955",
+        "name": "Pan🍥",
+        "pinned_tweet_id": "1670140488639455232",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1423494052733874182/1746011625",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1721862599686733824/2W8dEMkd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 534,
+          "like_count": 26817,
+          "listed_count": 1,
+          "media_count": 245,
+          "tweet_count": 10618
+        },
+        "url": "",
+        "username": "SaturnXVIII_Pan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

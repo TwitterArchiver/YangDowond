@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117100889588834304",
+        "3_2117100889580462080"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2117100923482988856",
+    "created_at": "2026-11-02T03:46:08.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T04:46:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117100923482988856"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PFw63pgAfR",
+          "end": 57,
+          "expanded_url": "https://x.com/YangDowond/status/2117100923482988856/photo/1",
+          "media_key": "3_2117100889588834304",
+          "start": 34,
+          "url": "https://t.co/PFw63pgAfR"
+        },
+        {
+          "display_url": "pic.x.com/PFw63pgAfR",
+          "end": 57,
+          "expanded_url": "https://x.com/YangDowond/status/2117100923482988856/photo/1",
+          "media_key": "3_2117100889580462080",
+          "start": 34,
+          "url": "https://t.co/PFw63pgAfR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117100923482988856",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117100889588834304"
+      },
+      {
+        "media_key": "3_2117100889580462080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "刷到了自己的收藏，很好吃的德国酸菜，但它给我带来过一次噩梦般的体验\n那是吃完它之后的第三天，我完全不知道的它的酪胺含量如此之高，我使用了5t总计25mg的司来吉兰和1000mg的PEA，一开始浑身剧烈润滑感剧烈欣快随之而来的就是剧烈的头痛，头痛欲裂，用血压计测了一下高压到了230，吃了10t总计250mg的美托洛尔之后血压下降头痛感降低但血压仍然不低（图2），后来服用4t总计300微克的可乐定才将头痛感彻底消除，此时已无力测量血压，瘫倒在床上\n自此之后，尽管我非常喜欢德国酸菜的口味，但我一口再也没吃过"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "刷到了自己的收藏，很好吃的德国酸菜，但它给我带来过一次噩梦般的体验 https://t.co/PFw63pgAfR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2117100889588834304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWF0Cs2bIAAVN6k.jpg",
+        "width": 1206
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2117100889580462080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWF0Cs0bYAArBF4.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117100889588834304",
+            "3_2117100889580462080"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2117100923482988856",
+        "created_at": "2026-11-02T03:46:08.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:46:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117100923482988856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PFw63pgAfR",
+              "end": 57,
+              "expanded_url": "https://x.com/YangDowond/status/2117100923482988856/photo/1",
+              "media_key": "3_2117100889588834304",
+              "start": 34,
+              "url": "https://t.co/PFw63pgAfR"
+            },
+            {
+              "display_url": "pic.x.com/PFw63pgAfR",
+              "end": 57,
+              "expanded_url": "https://x.com/YangDowond/status/2117100923482988856/photo/1",
+              "media_key": "3_2117100889580462080",
+              "start": 34,
+              "url": "https://t.co/PFw63pgAfR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117100923482988856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117100889588834304"
+          },
+          {
+            "media_key": "3_2117100889580462080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "刷到了自己的收藏，很好吃的德国酸菜，但它给我带来过一次噩梦般的体验\n那是吃完它之后的第三天，我完全不知道的它的酪胺含量如此之高，我使用了5t总计25mg的司来吉兰和1000mg的PEA，一开始浑身剧烈润滑感剧烈欣快随之而来的就是剧烈的头痛，头痛欲裂，用血压计测了一下高压到了230，吃了10t总计250mg的美托洛尔之后血压下降头痛感降低但血压仍然不低（图2），后来服用4t总计300微克的可乐定才将头痛感彻底消除，此时已无力测量血压，瘫倒在床上\n自此之后，尽管我非常喜欢德国酸菜的口味，但我一口再也没吃过"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刷到了自己的收藏，很好吃的德国酸菜，但它给我带来过一次噩梦般的体验 https://t.co/PFw63pgAfR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2117100923482988856",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 386,
+          "like_count": 614,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1130
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

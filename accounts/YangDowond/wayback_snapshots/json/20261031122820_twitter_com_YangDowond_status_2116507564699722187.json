@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2116470285956448745",
+    "created_at": "2026-10-31T12:28:20.000Z",
+    "display_text_range": [
+      14,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:28:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116507564699722187"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1797143402347479040",
+          "start": 0,
+          "username": "reisenuinab4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116507564699722187",
+    "in_reply_to_user_id": "1797143402347479040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116495065828970994",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@reisenuinab4 我是不喜欢鼻吸啦，我也不喜欢玩bzd，我要不口服普瑞+巴氯芬，要不就直接玩阿片注射了（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116470285956448745",
+        "created_at": "2026-10-31T12:28:20.000Z",
+        "display_text_range": [
+          14,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:28:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116507564699722187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1797143402347479040",
+              "start": 0,
+              "username": "reisenuinab4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116507564699722187",
+        "in_reply_to_user_id": "1797143402347479040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116495065828970994",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@reisenuinab4 我是不喜欢鼻吸啦，我也不喜欢玩bzd，我要不口服普瑞+巴氯芬，要不就直接玩阿片注射了（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1797143402347479040",
+        "conversation_id": "2116470285956448745",
+        "created_at": "2026-10-31T11:38:40.000Z",
+        "display_text_range": [
+          12,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116495065828970994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116495065828970994",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116494388247531742",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 口服就没有那种轻飘飘的感觉呢。。。不过鼻吸真的是很好玩就对了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116507564699722187",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 385,
+          "like_count": 611,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 1115
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T05:49:33.000Z",
+        "description": "call me 優曇華。如果你想吃刀削面或平壤槟榔，我会随时在永远亭等你。\n我推：小花衣こっこ，佐藤日向",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chemlogix.org",
+                "end": 23,
+                "expanded_url": "http://chemlogix.org",
+                "start": 0,
+                "url": "https://t.co/VekUHXIMKt"
+              }
+            ]
+          }
+        },
+        "id": "1797143402347479040",
+        "is_identity_verified": false,
+        "location": "红金路102号",
+        "most_recent_tweet_id": "2116504572453949788",
+        "name": "优昙华U·1n4bA(💊代)",
+        "pinned_tweet_id": "2116187376003452995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797143402347479040/1793438706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116459221567057920/uKShKrcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 925,
+          "following_count": 933,
+          "like_count": 10051,
+          "listed_count": 3,
+          "media_count": 499,
+          "tweet_count": 3126
+        },
+        "url": "https://t.co/VekUHXIMKt",
+        "username": "reisenuinab4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

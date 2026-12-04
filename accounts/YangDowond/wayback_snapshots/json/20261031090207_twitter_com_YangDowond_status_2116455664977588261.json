@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2116418353908895989",
+    "created_at": "2026-10-31T09:02:07.000Z",
+    "display_text_range": [
+      12,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T10:02:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116455664977588261"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2015838578337820672",
+          "start": 0,
+          "username": "Luna_vvvuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116455664977588261",
+    "in_reply_to_user_id": "990585162722242560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116455433514963171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Luna_vvvuu 不过AU的管制情况似乎更恐怖，但我不了解，应该是比us更严格的吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116418353908895989",
+        "created_at": "2026-10-31T09:02:07.000Z",
+        "display_text_range": [
+          12,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:02:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116455664977588261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2015838578337820672",
+              "start": 0,
+              "username": "Luna_vvvuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116455664977588261",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116455433514963171",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Luna_vvvuu 不过AU的管制情况似乎更恐怖，但我不了解，应该是比us更严格的吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2116418353908895989",
+        "created_at": "2026-10-31T09:01:11.000Z",
+        "display_text_range": [
+          12,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116455433514963171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2015838578337820672",
+              "start": 0,
+              "username": "Luna_vvvuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116455433514963171",
+        "in_reply_to_user_id": "2015838578337820672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116418353908895989",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Luna_vvvuu 现在哪怕是CVS供货端那边管制bzd堪称恐怖，虽然只是附表4，这也和芬太尼危机有关，当时人们追求xanax的镇静感但管制严格于是地下芬太尼伪装成阿普唑仑出现了…唉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2116455664977588261",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 382,
+          "like_count": 604,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1105
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T17:25:44.000Z",
+        "description": "精神病大集合体\n长居澳洲\n普瑞巴林的仆人\n顺直和粉红颁发毕业证 🏳️‍🌈",
+        "id": "2015838578337820672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116448643503013924",
+        "name": "Luna",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112340786172116992/pgAH2l_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 117,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "Luna_vvvuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

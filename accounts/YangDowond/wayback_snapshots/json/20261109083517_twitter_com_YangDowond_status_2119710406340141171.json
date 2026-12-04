@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2119683321542434944",
+    "created_at": "2026-11-09T08:35:17.000Z",
+    "display_text_range": [
+      15,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:35:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119710406340141171"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1696818325832261632",
+          "start": 0,
+          "username": "Yuuko_kitsune"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119710406340141171",
+    "in_reply_to_user_id": "1696818325832261632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119709710442238202",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuuko_kitsune GABA-A耐受高的话，你GABA-B耐受如何，如果不高的话，要紧急抗躯体化激动它，带来极深度且远甚于GABA-A激动的镇静，30-50mg巴氯芬，我常用的一招，我是来回倒两种GABA受体的耐受（巴氯芬教徒仍然在传教这一块"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2119683321542434944",
+        "created_at": "2026-11-09T08:35:17.000Z",
+        "display_text_range": [
+          15,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:35:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119710406340141171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1696818325832261632",
+              "start": 0,
+              "username": "Yuuko_kitsune"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119710406340141171",
+        "in_reply_to_user_id": "1696818325832261632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119709710442238202",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuuko_kitsune GABA-A耐受高的话，你GABA-B耐受如何，如果不高的话，要紧急抗躯体化激动它，带来极深度且远甚于GABA-A激动的镇静，30-50mg巴氯芬，我常用的一招，我是来回倒两种GABA受体的耐受（巴氯芬教徒仍然在传教这一块"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1696818325832261632",
+        "conversation_id": "2119683321542434944",
+        "created_at": "2026-11-09T08:32:31.000Z",
+        "display_text_range": [
+          12,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:32:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119709710442238202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "990585162722242560",
+              "start": 0,
+              "username": "YangDowond"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119709710442238202",
+        "in_reply_to_user_id": "990585162722242560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119709078914204134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YangDowond 阿普抗强迫更好吧，劳拉抗焦虑更好用。试过劳拉论盒吃，也就那样，没办法完全解决，最多不要让我倒地上抽搐。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2119710406340141171",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 634,
+          "following_count": 379,
+          "like_count": 678,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 1228
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-30T09:33:23.000Z",
+        "description": "⚠️自傷行為⚠️/潜伏于这人世间的狐狸/复学中/MtX🏳️‍⚧️小证含糖HRT:2024.10.25/战地薯条/狐狸是神明大人派遣到人间的使者，所以狐狸是天使哦！难受的时候、痛苦的时候，来找狐狸吧。不设门槛",
+        "id": "1696818325832261632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119710108720693745",
+        "name": "有狐ハチ",
+        "pinned_tweet_id": "1804614998674846113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696818325832261632/1693389119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1989377535579471872/0BhaEpqF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2410,
+          "following_count": 808,
+          "like_count": 3415,
+          "listed_count": 7,
+          "media_count": 161,
+          "tweet_count": 598
+        },
+        "url": "",
+        "username": "Yuuko_kitsune",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

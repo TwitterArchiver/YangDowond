@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2125152275794669664",
+    "created_at": "2026-11-24T09:15:41.000Z",
+    "display_text_range": [
+      11,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T10:15:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125156390834700615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1737447648536506368",
+          "start": 0,
+          "username": "_AngelDe_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125156390834700615",
+    "in_reply_to_user_id": "1737447648536506368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125152275794669664",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_AngelDe_ 日版达利我没吃过，但我忽悠我妈吃了一次（）\n但她感觉此日嗜睡感也很强烈\n我感觉梦境感最强的药物其实是那个戒烟用的伐尼克兰（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125152247709569024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4OtbJaEAAnz1f.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2125152275794669664",
+        "created_at": "2026-11-24T09:15:41.000Z",
+        "display_text_range": [
+          11,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125156390834700615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1737447648536506368",
+              "start": 0,
+              "username": "_AngelDe_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125156390834700615",
+        "in_reply_to_user_id": "1737447648536506368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125152275794669664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_AngelDe_ 日版达利我没吃过，但我忽悠我妈吃了一次（）\n但她感觉此日嗜睡感也很强烈\n我感觉梦境感最强的药物其实是那个戒烟用的伐尼克兰（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125152247709569024"
+          ]
+        },
+        "author_id": "1737447648536506368",
+        "conversation_id": "2125152275794669664",
+        "created_at": "2026-11-24T08:59:20.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125152275794669664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LGdFR3hM6s",
+              "end": 123,
+              "expanded_url": "https://x.com/_AngelDe_/status/2125152275794669664/photo/1",
+              "media_key": "3_2125152247709569024",
+              "start": 100,
+              "url": "https://t.co/LGdFR3hM6s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125152275794669664",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125152247709569024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "日产Lemborexant，第一次服用DORA的感觉还蛮不错，噩梦什么的还不至于，可以说是生动与沉浸的梦境。还有这玩意半衰期真的好长 （17h），次日也会感到十分困倦甚至嗜睡感，Dari可能会好点？ https://t.co/LGdFR3hM6s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2125156390834700615",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 391,
+          "like_count": 742,
+          "listed_count": 1,
+          "media_count": 196,
+          "tweet_count": 1305
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T12:25:36.000Z",
+        "description": "反正我们都会在地狱相见",
+        "id": "1737447648536506368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125152275794669664",
+        "name": "AngelDeus",
+        "pinned_tweet_id": "2090404337117962470",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737447648536506368/1791731387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832578462164643840/ELvt_My1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 170,
+          "like_count": 5426,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 843
+        },
+        "url": "",
+        "username": "_AngelDe_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

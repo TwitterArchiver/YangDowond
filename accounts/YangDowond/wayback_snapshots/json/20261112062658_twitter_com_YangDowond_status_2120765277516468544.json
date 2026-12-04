@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120765265470529536",
+        "3_2120765265441173504"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2120765277516468544",
+    "created_at": "2026-11-12T06:26:58.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T07:26:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120765277516468544"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eDb3gQxgty",
+          "end": 65,
+          "expanded_url": "https://x.com/YangDowond/status/2120765277516468544/photo/1",
+          "media_key": "3_2120765265470529536",
+          "start": 42,
+          "url": "https://t.co/eDb3gQxgty"
+        },
+        {
+          "display_url": "pic.x.com/eDb3gQxgty",
+          "end": 65,
+          "expanded_url": "https://x.com/YangDowond/status/2120765277516468544/photo/1",
+          "media_key": "3_2120765265441173504",
+          "start": 42,
+          "url": "https://t.co/eDb3gQxgty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120765277516468544",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120765265470529536"
+      },
+      {
+        "media_key": "3_2120765265441173504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在单一手性已经被提纯成药的如今，还能看到在卖消旋体的西酞普兰真是一件很难形容的事呢 https://t.co/eDb3gQxgty"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "3_2120765265470529536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW54xcxboAAwmew.jpg",
+        "width": 1000
+      },
+      {
+        "height": 2149,
+        "media_key": "3_2120765265441173504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW54xcqbsAAlafC.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120765265470529536",
+            "3_2120765265441173504"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2120765277516468544",
+        "created_at": "2026-11-12T06:26:58.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120765277516468544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eDb3gQxgty",
+              "end": 65,
+              "expanded_url": "https://x.com/YangDowond/status/2120765277516468544/photo/1",
+              "media_key": "3_2120765265470529536",
+              "start": 42,
+              "url": "https://t.co/eDb3gQxgty"
+            },
+            {
+              "display_url": "pic.x.com/eDb3gQxgty",
+              "end": 65,
+              "expanded_url": "https://x.com/YangDowond/status/2120765277516468544/photo/1",
+              "media_key": "3_2120765265441173504",
+              "start": 42,
+              "url": "https://t.co/eDb3gQxgty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120765277516468544",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120765265470529536"
+          },
+          {
+            "media_key": "3_2120765265441173504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在单一手性已经被提纯成药的如今，还能看到在卖消旋体的西酞普兰真是一件很难形容的事呢 https://t.co/eDb3gQxgty"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2120765277516468544",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 381,
+          "like_count": 683,
+          "listed_count": 1,
+          "media_count": 190,
+          "tweet_count": 1240
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

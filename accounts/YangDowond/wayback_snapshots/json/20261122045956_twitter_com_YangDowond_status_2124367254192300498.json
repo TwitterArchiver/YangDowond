@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2124350088457986105",
+    "created_at": "2026-11-22T04:59:56.000Z",
+    "display_text_range": [
+      16,
+      151
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:59:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124367254192300498"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2089362780633931776",
+          "start": 0,
+          "username": "chooselifehnvj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124367254192300498",
+    "in_reply_to_user_id": "2089362780633931776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124350088457986105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chooselifehnvj 想玩兴奋剂的话可以去诊断个ADHD弄点哌甲酯来玩或者是不想去医院可以搞点司来吉兰+PEA，不过我现在几乎不怎么玩兴奋剂啦\n如果感兴趣的话可以尝试一下老圈老一辈玩法，自造Auvelity：先吃安非他酮然后吃DXM，享受轻度解离+血清素飙升+Sigma-1受体激动的狂暴（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1143,
+        "media_key": "3_2124350082451750912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXs1JQsbwAAtWVs.jpg",
+        "width": 854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2124350088457986105",
+        "created_at": "2026-11-22T04:59:56.000Z",
+        "display_text_range": [
+          16,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:59:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124367254192300498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2089362780633931776",
+              "start": 0,
+              "username": "chooselifehnvj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124367254192300498",
+        "in_reply_to_user_id": "2089362780633931776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124350088457986105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chooselifehnvj 想玩兴奋剂的话可以去诊断个ADHD弄点哌甲酯来玩或者是不想去医院可以搞点司来吉兰+PEA，不过我现在几乎不怎么玩兴奋剂啦\n如果感兴趣的话可以尝试一下老圈老一辈玩法，自造Auvelity：先吃安非他酮然后吃DXM，享受轻度解离+血清素飙升+Sigma-1受体激动的狂暴（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124350082451750912"
+          ]
+        },
+        "author_id": "2089362780633931776",
+        "conversation_id": "2124350088457986105",
+        "created_at": "2026-11-22T03:51:44.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124350088457986105"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2zjRFKtDom",
+              "end": 57,
+              "expanded_url": "https://x.com/chooselifehnvj/status/2124350088457986105/photo/1",
+              "media_key": "3_2124350082451750912",
+              "start": 34,
+              "url": "https://t.co/2zjRFKtDom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124350088457986105",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124350082451750912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 266,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "以下是我整理的我手上有的物质（谁给我推点好吃的，我不知道吃什么了😇 https://t.co/2zjRFKtDom"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2124367254192300498",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 675,
+          "following_count": 382,
+          "like_count": 712,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 1283
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "=桥克力or巧克力\n💊都回 友所有人 性别男 取向男 爱好男 高强度刷推 48h推特没动静不是o死了就是被晶了\n声明：本人不滥用任何物质 所有都是经医师开具处方严格按照医师指导服用 请不要问我感觉/渠道 统一回复我不知道我不清楚 因为我是按照处方服用 本人严格尊守国家法律法规 无不良影响",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "location": "距离你0.9公里",
+        "most_recent_tweet_id": "2124363165651870192",
+        "name": "桥克力🏳️‍🌈",
+        "pinned_tweet_id": "2124337819300798883",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124337217296601088/FDeMyHTv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 469,
+          "like_count": 3420,
+          "listed_count": 2,
+          "media_count": 176,
+          "tweet_count": 2285
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "990585162722242560",
+    "conversation_id": "2120701110801371334",
+    "created_at": "2026-11-12T04:51:39.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:51:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120741289763516491"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1442902012467695619",
+          "start": 0,
+          "username": "KaminokawaClash"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120741289763516491",
+    "in_reply_to_user_id": "1442902012467695619",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120701110801371334",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KaminokawaClash Liz！！😭😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2120570647462207488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3HxMMa4AAh0X7.jpg",
+        "width": 2892
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "990585162722242560",
+        "conversation_id": "2120701110801371334",
+        "created_at": "2026-11-12T04:51:39.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120741289763516491"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1442902012467695619",
+              "start": 0,
+              "username": "KaminokawaClash"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120741289763516491",
+        "in_reply_to_user_id": "1442902012467695619",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120701110801371334",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KaminokawaClash Liz！！😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120570647462207488"
+          ]
+        },
+        "author_id": "1442902012467695619",
+        "conversation_id": "2120701110801371334",
+        "created_at": "2026-11-12T02:12:00.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:12:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120701110801371334"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 0,
+              "tag": "kmnzart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WGoZOIQGSG",
+              "end": 49,
+              "expanded_url": "https://x.com/KaminokawaClash/status/2120701110801371334/photo/1",
+              "media_key": "3_2120570647462207488",
+              "start": 26,
+              "url": "https://t.co/WGoZOIQGSG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120701110801371334",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120570647462207488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 4010,
+          "like_count": 396,
+          "quote_count": 4,
+          "reply_count": 5,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "#kmnzart \nこの世界線はどこにありますか？ https://t.co/WGoZOIQGSG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2120741289763516491",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 381,
+          "like_count": 683,
+          "listed_count": 1,
+          "media_count": 189,
+          "tweet_count": 1238
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-28T17:20:35.000Z",
+        "description": "好き勝手描きたいものを描いていきますので。女の子にr18玩具持たせたり火薬で鉄が飛ぶモノを持たせたりしてるお絵描きをよく描きます。 skeb↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@KaminokawaCla…",
+                "end": 23,
+                "expanded_url": "https://skeb.jp/@KaminokawaClash",
+                "start": 0,
+                "url": "https://t.co/bFafFtiBnZ"
+              }
+            ]
+          }
+        },
+        "id": "1442902012467695619",
+        "is_identity_verified": false,
+        "location": "事故現場",
+        "most_recent_tweet_id": "2120735205346701429",
+        "name": "上ノ河 ささる@C109全通のアホ",
+        "pinned_tweet_id": "2118671071667015909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442902012467695619/1740423181",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048388682504450048/gd0mnhHY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 265,
+          "like_count": 9864,
+          "listed_count": 14,
+          "media_count": 731,
+          "tweet_count": 4839
+        },
+        "url": "https://t.co/bFafFtiBnZ",
+        "username": "KaminokawaClash",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

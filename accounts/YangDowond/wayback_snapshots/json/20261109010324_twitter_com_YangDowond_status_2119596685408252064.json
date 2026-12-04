@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119596663962763264",
+        "3_2119596663937617921",
+        "3_2119596663946059776",
+        "3_2119596663966961664"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2119596685408252064",
+    "created_at": "2026-11-09T01:03:24.000Z",
+    "display_text_range": [
+      0,
+      158
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T02:03:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119596685408252064"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fVkwtlVRhp",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+          "media_key": "3_2119596663962763264",
+          "start": 159,
+          "url": "https://t.co/fVkwtlVRhp"
+        },
+        {
+          "display_url": "pic.x.com/fVkwtlVRhp",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+          "media_key": "3_2119596663937617921",
+          "start": 159,
+          "url": "https://t.co/fVkwtlVRhp"
+        },
+        {
+          "display_url": "pic.x.com/fVkwtlVRhp",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+          "media_key": "3_2119596663946059776",
+          "start": 159,
+          "url": "https://t.co/fVkwtlVRhp"
+        },
+        {
+          "display_url": "pic.x.com/fVkwtlVRhp",
+          "end": 182,
+          "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+          "media_key": "3_2119596663966961664",
+          "start": 159,
+          "url": "https://t.co/fVkwtlVRhp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119596685408252064",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119596663962763264"
+      },
+      {
+        "media_key": "3_2119596663937617921"
+      },
+      {
+        "media_key": "3_2119596663946059776"
+      },
+      {
+        "media_key": "3_2119596663966961664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "好啦，既然昨天已经基本了解结构了 那么吗啡家族系列第二弹开始吧\n第二梯队： C7=C8双键加氢与C6酮基化—打开构象枷锁的半合成主力\n化学家很快发现 ，原版吗啡C环上的那根C7=C8双键并不是必需的，如果用催化加氢技术把这根双键抹平变成单键 (C7-C8饱和) , 甚至进一步把C6位的羟基氧化成双键氧 (C6酮基) ,C环的柔韧度与电子云分布会发生质变，诞生出一批临床真正的顶梁柱\n\n1.二氢吗啡（Dihydromorphine）—抹平双键的第一步（效力：1.2–1.5×）\n【改动位置】仅一处改动：将吗啡C7=C8双键催化加氢还原为单键（-CH2-CH2-），其余（C3-OH,C6-OH）完全不变\n【药理解析】消除了C环的双键张力后，C环可以更自由地采取椅式或船式构象，从而使C6位与受体疏水腔的贴合度提升，镇痛效力比原版吗啡提高约20%–50%，且作用时间略微延长\n\n2.二氢可待因（Dihydrocodeine，DHC）—可待因的饱和升级版，也是大家喜闻乐见的白兔Bron的可玩成分（效力：0.15–0.2×）\n【改动位置】在吗啡基础上改动两处：C3羟基甲醚化（-OCH3）+C7=C8双键还原为单键。\n【药理解析】也就是把可待因的C7=C8双键加氢。这一简单改动使其口服镇痛效力提升至可待\n因的1.5–2倍（约为口服吗啡的1/5到1/6）。与可待因完全依赖CYP2D6代谢不同，二氢可待因本身就具备一定的直接μ受体激动活性，因此在临床中度疼痛（如术后痛、牙痛、骨关节痛管理中表现比可待因更稳定）\n因为一共只能发四张图，这里这两位我们就只给一张二氢吗啡的图了，二氢可待因你根据描述可以自己想象（图1）\n\n3.地索吗啡（Desomorphine，二氢脱氧吗啡）—拔除C6羟基的极速猛兽（效力：8–10×）图2\n【改动位置】在吗啡基础上改动两处：C7=C8双键还原为单键+彻底拔除C6位的羟基（变成普通的亚甲基-CH2-）\n【药理解析】1932年合成的经典药物（曾以Permonid商品名在瑞士上市），拔掉C6极性羟基并抹平双键后，整个C环变成了一个纯粹的、极度亲脂的环己烷环！它不仅与μ受体的疏水腔完美契合，而且穿透血脑屏障的速度快得惊人，镇痛效力飙升至吗啡的8–10倍。但由于它代谢极快、维持时间仅1–2小时且极易成瘾，早已被正规医疗淘汰（后来不法分子在地下作坊用含可待因的止咳药片加红磷和碘粗糙还原出它，因其杂质腐蚀血管导致皮肤坏死如鳞片，得名恶魔毒品“Krokodil鳄鱼”）\n\n4.氢吗啡酮（Hydromorphone，二氢吗啡酮）—重症镇痛的黄金注射液（效力：5–7×静注/4–5×口服）图3\n【改动位置】在吗啡基础上改动两处：C7=C8双键还原为单键+C6位醇羟基氧化为酮基（=O）（其分子式与吗啡完全相同，皆为C17H19NO3，两者在化学上是同分异构体）\n其实就是C环加氢催化然后C6羟基氧化为酮基的产物\n【药理解析】通过铂/钯催化剂在酸性条件下加热，吗啡的双键氢会直接转移并把C6-OH变成酮基，这一乾坤大挪移让分子极性降低、C环构象重塑，静脉镇痛效力一举跃升至吗啡的5-7倍，更重要的是，因为C6已经变成了酮基，它在肝脏不会像吗啡那样生成具有肾脏蓄积毒性的M6G，因此在肝肾功能不全的重症癌痛患者中，氢吗啡酮是比吗啡更安全、更强效的王牌替代品\n\n5.氢可酮（Hydrocodone，二氢可待因酮）—北美处方量第一的口服中坚（效力：1.0–1.5×口服）图4\n【改动位置】在吗啡基础上改动三处：C3羟基甲醚化（-OCH3）+C7=C8双键还原为单键+C6羟基氧化为酮基（=O），其实就算是可待因C6加氢催化然后C6羟基氧化为酮基的产物\n【药理解析】它既是氢吗啡酮的3-甲醚，也是可待因的同分异构体（C18H21NO3），得益于C3甲氧基的保护，它口服吸收极好，口服效力与口服吗啡相当（约为可待因的6–8倍）它在体内同样部分经CYP2D6脱甲基转化为效力强5–7倍的氢吗啡酮发挥强效镇痛作用"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好啦，既然昨天已经基本了解结构了 那么吗啡家族系列第二弹开始吧\n第二梯队： C7=C8双键加氢与C6酮基化—打开构象枷锁的半合成主力\n化学家很快发现 ，原版吗啡C环上的那根C7=C8双键并不是必需的，如果用催化加氢技术把这根双键抹平变成单键 (C7-C8饱和) , 甚至进一步把C6位的羟基氧化成双键氧 (C6酮基) https://t.co/fVkwtlVRhp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1311,
+        "media_key": "3_2119596663962763264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpR746agAAMS1n.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1189,
+        "media_key": "3_2119596663937617921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpR740a0AEmpq2.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1252,
+        "media_key": "3_2119596663946059776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpR742boAAva1O.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1229,
+        "media_key": "3_2119596663966961664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpR747akAAtpoD.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119596663962763264",
+            "3_2119596663937617921",
+            "3_2119596663946059776",
+            "3_2119596663966961664"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2119596685408252064",
+        "created_at": "2026-11-09T01:03:24.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:03:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119596685408252064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fVkwtlVRhp",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+              "media_key": "3_2119596663962763264",
+              "start": 159,
+              "url": "https://t.co/fVkwtlVRhp"
+            },
+            {
+              "display_url": "pic.x.com/fVkwtlVRhp",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+              "media_key": "3_2119596663937617921",
+              "start": 159,
+              "url": "https://t.co/fVkwtlVRhp"
+            },
+            {
+              "display_url": "pic.x.com/fVkwtlVRhp",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+              "media_key": "3_2119596663946059776",
+              "start": 159,
+              "url": "https://t.co/fVkwtlVRhp"
+            },
+            {
+              "display_url": "pic.x.com/fVkwtlVRhp",
+              "end": 182,
+              "expanded_url": "https://x.com/YangDowond/status/2119596685408252064/photo/1",
+              "media_key": "3_2119596663966961664",
+              "start": 159,
+              "url": "https://t.co/fVkwtlVRhp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119596685408252064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119596663962763264"
+          },
+          {
+            "media_key": "3_2119596663937617921"
+          },
+          {
+            "media_key": "3_2119596663946059776"
+          },
+          {
+            "media_key": "3_2119596663966961664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "好啦，既然昨天已经基本了解结构了 那么吗啡家族系列第二弹开始吧\n第二梯队： C7=C8双键加氢与C6酮基化—打开构象枷锁的半合成主力\n化学家很快发现 ，原版吗啡C环上的那根C7=C8双键并不是必需的，如果用催化加氢技术把这根双键抹平变成单键 (C7-C8饱和) , 甚至进一步把C6位的羟基氧化成双键氧 (C6酮基) ,C环的柔韧度与电子云分布会发生质变，诞生出一批临床真正的顶梁柱\n\n1.二氢吗啡（Dihydromorphine）—抹平双键的第一步（效力：1.2–1.5×）\n【改动位置】仅一处改动：将吗啡C7=C8双键催化加氢还原为单键（-CH2-CH2-），其余（C3-OH,C6-OH）完全不变\n【药理解析】消除了C环的双键张力后，C环可以更自由地采取椅式或船式构象，从而使C6位与受体疏水腔的贴合度提升，镇痛效力比原版吗啡提高约20%–50%，且作用时间略微延长\n\n2.二氢可待因（Dihydrocodeine，DHC）—可待因的饱和升级版，也是大家喜闻乐见的白兔Bron的可玩成分（效力：0.15–0.2×）\n【改动位置】在吗啡基础上改动两处：C3羟基甲醚化（-OCH3）+C7=C8双键还原为单键。\n【药理解析】也就是把可待因的C7=C8双键加氢。这一简单改动使其口服镇痛效力提升至可待\n因的1.5–2倍（约为口服吗啡的1/5到1/6）。与可待因完全依赖CYP2D6代谢不同，二氢可待因本身就具备一定的直接μ受体激动活性，因此在临床中度疼痛（如术后痛、牙痛、骨关节痛管理中表现比可待因更稳定）\n因为一共只能发四张图，这里这两位我们就只给一张二氢吗啡的图了，二氢可待因你根据描述可以自己想象（图1）\n\n3.地索吗啡（Desomorphine，二氢脱氧吗啡）—拔除C6羟基的极速猛兽（效力：8–10×）图2\n【改动位置】在吗啡基础上改动两处：C7=C8双键还原为单键+彻底拔除C6位的羟基（变成普通的亚甲基-CH2-）\n【药理解析】1932年合成的经典药物（曾以Permonid商品名在瑞士上市），拔掉C6极性羟基并抹平双键后，整个C环变成了一个纯粹的、极度亲脂的环己烷环！它不仅与μ受体的疏水腔完美契合，而且穿透血脑屏障的速度快得惊人，镇痛效力飙升至吗啡的8–10倍。但由于它代谢极快、维持时间仅1–2小时且极易成瘾，早已被正规医疗淘汰（后来不法分子在地下作坊用含可待因的止咳药片加红磷和碘粗糙还原出它，因其杂质腐蚀血管导致皮肤坏死如鳞片，得名恶魔毒品“Krokodil鳄鱼”）\n\n4.氢吗啡酮（Hydromorphone，二氢吗啡酮）—重症镇痛的黄金注射液（效力：5–7×静注/4–5×口服）图3\n【改动位置】在吗啡基础上改动两处：C7=C8双键还原为单键+C6位醇羟基氧化为酮基（=O）（其分子式与吗啡完全相同，皆为C17H19NO3，两者在化学上是同分异构体）\n其实就是C环加氢催化然后C6羟基氧化为酮基的产物\n【药理解析】通过铂/钯催化剂在酸性条件下加热，吗啡的双键氢会直接转移并把C6-OH变成酮基，这一乾坤大挪移让分子极性降低、C环构象重塑，静脉镇痛效力一举跃升至吗啡的5-7倍，更重要的是，因为C6已经变成了酮基，它在肝脏不会像吗啡那样生成具有肾脏蓄积毒性的M6G，因此在肝肾功能不全的重症癌痛患者中，氢吗啡酮是比吗啡更安全、更强效的王牌替代品\n\n5.氢可酮（Hydrocodone，二氢可待因酮）—北美处方量第一的口服中坚（效力：1.0–1.5×口服）图4\n【改动位置】在吗啡基础上改动三处：C3羟基甲醚化（-OCH3）+C7=C8双键还原为单键+C6羟基氧化为酮基（=O），其实就算是可待因C6加氢催化然后C6羟基氧化为酮基的产物\n【药理解析】它既是氢吗啡酮的3-甲醚，也是可待因的同分异构体（C18H21NO3），得益于C3甲氧基的保护，它口服吸收极好，口服效力与口服吗啡相当（约为可待因的6–8倍）它在体内同样部分经CYP2D6脱甲基转化为效力强5–7倍的氢吗啡酮发挥强效镇痛作用"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好啦，既然昨天已经基本了解结构了 那么吗啡家族系列第二弹开始吧\n第二梯队： C7=C8双键加氢与C6酮基化—打开构象枷锁的半合成主力\n化学家很快发现 ，原版吗啡C环上的那根C7=C8双键并不是必需的，如果用催化加氢技术把这根双键抹平变成单键 (C7-C8饱和) , 甚至进一步把C6位的羟基氧化成双键氧 (C6酮基) https://t.co/fVkwtlVRhp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2119596685408252064",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 380,
+          "like_count": 677,
+          "listed_count": 0,
+          "media_count": 186,
+          "tweet_count": 1222
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

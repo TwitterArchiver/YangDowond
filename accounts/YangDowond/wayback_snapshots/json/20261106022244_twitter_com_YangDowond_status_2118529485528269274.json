@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118529464623943680",
+        "3_2118529464640630784",
+        "3_2118529464670044160"
+      ]
+    },
+    "author_id": "990585162722242560",
+    "conversation_id": "2118529485528269274",
+    "created_at": "2026-11-06T02:22:44.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:22:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118529485528269274"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6Pr8V6A1xf",
+          "end": 70,
+          "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+          "media_key": "3_2118529464623943680",
+          "start": 47,
+          "url": "https://t.co/6Pr8V6A1xf"
+        },
+        {
+          "display_url": "pic.x.com/6Pr8V6A1xf",
+          "end": 70,
+          "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+          "media_key": "3_2118529464640630784",
+          "start": 47,
+          "url": "https://t.co/6Pr8V6A1xf"
+        },
+        {
+          "display_url": "pic.x.com/6Pr8V6A1xf",
+          "end": 70,
+          "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+          "media_key": "3_2118529464670044160",
+          "start": 47,
+          "url": "https://t.co/6Pr8V6A1xf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118529485528269274",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118529464623943680"
+      },
+      {
+        "media_key": "3_2118529464640630784"
+      },
+      {
+        "media_key": "3_2118529464670044160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "来看巴氯芬严重过量的直接情况\n这个例子，患者吞服了280mg（28t）的巴氯芬！其意图是自杀\n在无耐受或低耐受情况下，这个剂量会造成深度昏迷并引发类似脑死亡的症状（模拟脑死亡），因为在这个中毒剂量下服用者的脑干反射可完全消失！（这非常危险，如果有人试图使用这种物质自杀除非家属明确知道是巴氯芬中毒否则大多数医院是没办法正确诊断并下达错误的死亡诊断！）\n但大脑的可塑性也在这里，如果你梯度爬升剂量的话，逐渐爬升到这个剂量却也是没事的，当时法国医生阿梅森教授就是逐渐爬升的，他用37天时间每隔3-4天加码15-30mg最终到达了270mg每天的剂量并彻底戒除了酒精依赖（但这个剂量想降下来也得小心了）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "来看巴氯芬严重过量的直接情况\n这个例子，患者吞服了280mg（28t）的巴氯芬！其意图是自杀 https://t.co/6Pr8V6A1xf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1577,
+        "media_key": "3_2118529464623943680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWaHUtkb0AAByFz.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1834,
+        "media_key": "3_2118529464640630784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWaHUtoacAAQDme.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2211,
+        "media_key": "3_2118529464670044160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWaHUtvbQAAp65v.jpg",
+        "width": 1205
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118529464623943680",
+            "3_2118529464640630784",
+            "3_2118529464670044160"
+          ]
+        },
+        "author_id": "990585162722242560",
+        "conversation_id": "2118529485528269274",
+        "created_at": "2026-11-06T02:22:44.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118529485528269274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Pr8V6A1xf",
+              "end": 70,
+              "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+              "media_key": "3_2118529464623943680",
+              "start": 47,
+              "url": "https://t.co/6Pr8V6A1xf"
+            },
+            {
+              "display_url": "pic.x.com/6Pr8V6A1xf",
+              "end": 70,
+              "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+              "media_key": "3_2118529464640630784",
+              "start": 47,
+              "url": "https://t.co/6Pr8V6A1xf"
+            },
+            {
+              "display_url": "pic.x.com/6Pr8V6A1xf",
+              "end": 70,
+              "expanded_url": "https://x.com/YangDowond/status/2118529485528269274/photo/1",
+              "media_key": "3_2118529464670044160",
+              "start": 47,
+              "url": "https://t.co/6Pr8V6A1xf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118529485528269274",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118529464623943680"
+          },
+          {
+            "media_key": "3_2118529464640630784"
+          },
+          {
+            "media_key": "3_2118529464670044160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "来看巴氯芬严重过量的直接情况\n这个例子，患者吞服了280mg（28t）的巴氯芬！其意图是自杀\n在无耐受或低耐受情况下，这个剂量会造成深度昏迷并引发类似脑死亡的症状（模拟脑死亡），因为在这个中毒剂量下服用者的脑干反射可完全消失！（这非常危险，如果有人试图使用这种物质自杀除非家属明确知道是巴氯芬中毒否则大多数医院是没办法正确诊断并下达错误的死亡诊断！）\n但大脑的可塑性也在这里，如果你梯度爬升剂量的话，逐渐爬升到这个剂量却也是没事的，当时法国医生阿梅森教授就是逐渐爬升的，他用37天时间每隔3-4天加码15-30mg最终到达了270mg每天的剂量并彻底戒除了酒精依赖（但这个剂量想降下来也得小心了）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "来看巴氯芬严重过量的直接情况\n这个例子，患者吞服了280mg（28t）的巴氯芬！其意图是自杀 https://t.co/6Pr8V6A1xf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2018-04-29T13:34:41.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "California, United States",
+              "geo": {
+                "coordinates": [
+                  -119.75126,
+                  37.25022
+                ],
+                "type": "Point"
+              },
+              "region": "California"
+            }
+          ]
+        },
+        "description": "咸鱼",
+        "id": "990585162722242560",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2118529485528269274",
+        "name": "dowond yang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/990585162722242560/1526221546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/990789857126436864/Wjtj43g-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 394,
+          "like_count": 654,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1187
+        },
+        "url": "",
+        "username": "YangDowond",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
