@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-25T09:08:40",
+  "last_updated": "2026-12-25T09:24:51",
   "html": {
     "https://web.archive.org/web/20260210153902if_/https://twitter.com/YangDowond/status/2021247543737225707": {
       "status": "done",
@@ -13717,9 +13717,9 @@
       "referenced_by": [
         "20261029102502_twitter_com_YangDowond_status_2115751755841748998.json"
       ],
-      "last_updated": "2026-12-04T21:56:44",
+      "last_updated": "2026-12-25T09:24:44",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261029102502if_/https://pbs.twimg.com/profile_images/2115736195959603200/ymV01Avy_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/1904424090397724672/xyZN0s1d_normal.jpg": {
       "status": "done",
@@ -13774,13 +13774,13 @@
       "last_updated": "2026-12-04T21:56:39"
     },
     "https://pbs.twimg.com/profile_images/2116490394452283393/j_VRGQ8U_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20261031123049_twitter_com_YangDowond_status_2116508187830710592.json"
       ],
-      "last_updated": "2026-12-04T21:56:46",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261031123049if_/https://pbs.twimg.com/profile_images/2116490394452283393/j_VRGQ8U_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "last_updated": "2026-12-25T09:24:42",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261031123049if_/https://pbs.twimg.com/profile_images/2116490394452283393/j_VRGQ8U_normal.jpg",
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2116520036580106240/JOdyIYCG_normal.jpg": {
       "status": "done",
@@ -13794,9 +13794,9 @@
       "referenced_by": [
         "20261031153816_twitter_com_YangDowond_status_2116555359381004393.json"
       ],
-      "last_updated": "2026-12-04T21:56:48",
+      "last_updated": "2026-12-25T09:24:47",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261031153816if_/https://pbs.twimg.com/profile_images/2116492306757136384/nRzP3NoK_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/1789459005531987968/JdA_AKS4_normal.jpg": {
       "status": "done",
@@ -13929,31 +13929,31 @@
       "last_updated": "2026-12-04T21:56:39"
     },
     "https://pbs.twimg.com/profile_images/2114435460181508096/B8p89TJD_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20261107231646_twitter_com_YangDowond_status_2119207462368854385.json"
       ],
-      "last_updated": "2026-12-04T21:56:49",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261107231646if_/https://pbs.twimg.com/profile_images/2114435460181508096/B8p89TJD_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "last_updated": "2026-12-25T09:24:42",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261107231646if_/https://pbs.twimg.com/profile_images/2114435460181508096/B8p89TJD_normal.jpg",
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20261108001130_twitter_com_YangDowond_status_2119221234663834010.json"
       ],
-      "last_updated": "2026-12-04T21:56:51",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261108001130if_/https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "last_updated": "2026-12-25T09:24:41",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261108001130if_/https://pbs.twimg.com/profile_images/2117167669103509506/lWfFGaXH_normal.jpg",
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg": {
       "status": "failed",
       "referenced_by": [
         "20261108120108_twitter_com_YangDowond_status_2119399818808402408.json"
       ],
-      "last_updated": "2026-12-04T21:56:53",
+      "last_updated": "2026-12-25T09:24:49",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261108120108if_/https://pbs.twimg.com/profile_images/2115701065303879680/ev23bJwP_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/1989377535579471872/0BhaEpqF_normal.jpg": {
       "status": "done",
@@ -14009,9 +14009,9 @@
         "20261115112346_twitter_com_YangDowond_status_2121927134348448109.json",
         "20261115113249_twitter_com_YangDowond_status_2121929409263448490.json"
       ],
-      "last_updated": "2026-12-04T21:56:55",
+      "last_updated": "2026-12-25T09:24:51",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261115113249if_/https://pbs.twimg.com/profile_images/2095276221261037572/IqdYnMt__normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "miss_count": 4
     },
     "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg": {
       "status": "done",
@@ -14035,13 +14035,13 @@
       "last_updated": "2026-12-04T21:56:39"
     },
     "https://pbs.twimg.com/profile_images/2123349771092185088/QmzyyW0x_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20261119135320_twitter_com_YangDowond_status_2123414322995212432.json"
       ],
-      "last_updated": "2026-12-04T21:56:57",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20261119135320if_/https://pbs.twimg.com/profile_images/2123349771092185088/QmzyyW0x_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 2
+      "last_updated": "2026-12-25T09:24:41",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261119135320if_/https://pbs.twimg.com/profile_images/2123349771092185088/QmzyyW0x_normal.jpg",
+      "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2118867347339694080/jadY-cbU_normal.jpg": {
       "status": "done",
@@ -28453,7 +28453,7 @@
       "last_updated": "2026-12-04T21:56:39"
     },
     "20261031123049_twitter_com_YangDowond_status_2116508187830710592.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -28462,7 +28462,7 @@
           "https://pbs.twimg.com/profile_images/2116490394452283393/j_VRGQ8U_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-25T09:08:40",
+      "last_updated": "2026-12-25T09:24:42",
       "miss_count": 2
     },
     "20261031140046_twitter_com_YangDowond_status_2116530826712351118.json": {
@@ -29462,7 +29462,7 @@
       "last_updated": "2026-12-04T21:51:06"
     },
     "20261107231646_twitter_com_YangDowond_status_2119207462368854385.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWfXrzpaMAASG_4.jpg"
@@ -29473,11 +29473,11 @@
           "https://pbs.twimg.com/profile_images/2114435460181508096/B8p89TJD_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-25T09:08:40",
+      "last_updated": "2026-12-25T09:24:42",
       "miss_count": 2
     },
     "20261108001130_twitter_com_YangDowond_status_2119221234663834010.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HWjfDrba8AAiQyZ.jpg"
@@ -29489,7 +29489,7 @@
           "https://pbs.twimg.com/profile_images/1980093920013918208/69qMwGpP_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-25T09:08:40",
+      "last_updated": "2026-12-25T09:24:41",
       "miss_count": 2
     },
     "20261108012410_twitter_com_YangDowond_status_2119239522567557209.json": {
@@ -30006,7 +30006,7 @@
       "last_updated": "2026-12-04T21:56:39"
     },
     "20261119135320_twitter_com_YangDowond_status_2123414322995212432.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -30015,7 +30015,7 @@
           "https://pbs.twimg.com/profile_images/2123349771092185088/QmzyyW0x_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-25T09:08:40",
+      "last_updated": "2026-12-25T09:24:41",
       "miss_count": 2
     },
     "20261120032417_twitter_com_YangDowond_status_2123618404338901075.json": {
